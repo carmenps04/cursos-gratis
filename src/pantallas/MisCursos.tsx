@@ -7,6 +7,48 @@ import { ActividadReciente } from '../PanelLateral'
 
 const TERMINADOS: EstadoPersonal[] = ['Terminado', 'Certificado descargado', 'Publicado en LinkedIn']
 
+const CLAVE_META = 'cursos-gratis:meta:v1'
+
+function leerMeta(): number {
+  const n = Number(localStorage.getItem(CLAVE_META))
+  return Number.isFinite(n) && n > 0 ? Math.round(n) : 10
+}
+
+/** Meta anual de cursos terminados, con barra de progreso. Se guarda en este navegador. */
+function MetaAnual({ hechos, anio }: { hechos: number; anio: number }) {
+  const [meta, setMeta] = useState(leerMeta)
+  const [editando, setEditando] = useState(false)
+  const guardar = (v: number) => {
+    const n = Math.min(500, Math.max(1, Math.round(v) || 1))
+    setMeta(n)
+    localStorage.setItem(CLAVE_META, String(n))
+  }
+  const pct = Math.min(100, Math.round((hechos / meta) * 100))
+  const falta = Math.max(0, meta - hechos)
+  return (
+    <div className="meta-anual">
+      <div className="meta-cabecera">
+        <strong>Mi meta {anio}</strong>
+        {editando ? (
+          <label className="meta-editar">
+            <input type="number" min={1} max={500} value={meta} onChange={(e) => guardar(Number(e.target.value))} aria-label="Cursos que quieres terminar este año" autoFocus onBlur={() => setEditando(false)} onKeyDown={(e) => e.key === 'Enter' && setEditando(false)} />
+            <span>cursos</span>
+          </label>
+        ) : (
+          <button className="btn-texto" onClick={() => setEditando(true)}>Cambiar meta</button>
+        )}
+      </div>
+      <div className="meta-barra" role="progressbar" aria-valuemin={0} aria-valuemax={meta} aria-valuenow={hechos} aria-label={`${hechos} de ${meta} cursos terminados`}>
+        <span style={{ width: `${pct}%` }} />
+      </div>
+      <p className="meta-texto">
+        <strong>{hechos}</strong> de {meta} cursos terminados ({pct} %)
+        {' · '}{falta === 0 ? '¡Meta cumplida! 🎉' : `te ${falta === 1 ? 'falta 1' : `faltan ${falta}`}`}
+      </p>
+    </div>
+  )
+}
+
 const fmtDia = (iso?: string) =>
   iso ? new Date(iso).toLocaleDateString('es-ES', { day: 'numeric', month: 'short', year: 'numeric' }) : '—'
 
@@ -86,6 +128,8 @@ export default function MisCursos({ cat, prog }: { cat: Catalogo; prog: ApiProgr
   return (
     <div className="con-lateral">
     <section>
+      <MetaAnual hechos={terminadosAnio.length} anio={anio} />
+
       <div className="resumen">
         <div><strong>{terminadosAnio.length}</strong><span>terminados en {anio}</span></div>
         <div><strong>{horas}</strong><span>horas en {anio}{sinHoras ? ` (${sinHoras} sin dato)` : ''}</span></div>

@@ -6,7 +6,7 @@ import Ficha from './pantallas/Ficha'
 import MisCursos from './pantallas/MisCursos'
 import Convocatorias from './pantallas/Convocatorias'
 import Plataformas from './pantallas/Plataformas'
-import { IcoBuscar, IcoCalendario, IcoCampana, IcoExplorar, IcoMisCursos, IcoPlataformas } from './Iconos'
+import { IcoBuscar, IcoCalendario, IcoCampana, IcoExplorar, IcoLuna, IcoMisCursos, IcoPlataformas, IcoSol } from './Iconos'
 import { urgentes } from './PanelLateral'
 
 function useRuta() {
@@ -18,6 +18,27 @@ function useRuta() {
     return () => window.removeEventListener('hashchange', f)
   }, [])
   return ruta
+}
+
+const CLAVE_TEMA = 'cursos-gratis:tema'
+
+/** Tema claro u oscuro. Sin elección guardada, sigue al sistema. */
+function useTema() {
+  const sistema = () => (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro')
+  const [tema, setTema] = useState<'claro' | 'oscuro'>(() => {
+    const g = localStorage.getItem(CLAVE_TEMA)
+    return g === 'oscuro' || g === 'claro' ? g : sistema()
+  })
+  useEffect(() => {
+    document.documentElement.dataset.tema = tema
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', tema === 'oscuro' ? '#0f1319' : '#2f7cf6')
+  }, [tema])
+  const cambiar = () => setTema((t) => {
+    const n = t === 'oscuro' ? 'claro' : 'oscuro'
+    localStorage.setItem(CLAVE_TEMA, n)
+    return n
+  })
+  return { tema, cambiar }
 }
 
 const SECCIONES = [
@@ -48,6 +69,7 @@ export default function App() {
   const prog = useProgreso()
   const ruta = useRuta()
   const [busqueda, setBusqueda] = useState('')
+  const { tema, cambiar: cambiarTema } = useTema()
   const fichaId = ruta.startsWith('/curso/') ? decodeURIComponent(ruta.slice('/curso/'.length)) : null
   const activa = fichaId ? null : SECCIONES.find((s) => s.ruta === ruta)?.ruta ?? '/'
   const nGuardados = Object.keys(prog.progreso).length
@@ -96,6 +118,10 @@ export default function App() {
             />
           </label>
           <span className="actualizado">Catálogo actualizado: {catalogo ? fmtFecha(catalogo.actualizado) : '…'}</span>
+          <div className="acciones-sup">
+          <button className="btn-tema" onClick={cambiarTema} aria-label={tema === 'oscuro' ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro'} title={tema === 'oscuro' ? 'Modo claro' : 'Modo oscuro'}>
+            {tema === 'oscuro' ? <IcoSol size={20} /> : <IcoLuna size={20} />}
+          </button>
           <a
             href="#/convocatorias"
             className="campana"
@@ -105,6 +131,7 @@ export default function App() {
             <IcoCampana size={20} />
             {nUrgentes > 0 && <span className="punto-aviso">{nUrgentes}</span>}
           </a>
+          </div>
         </header>
         <main>
           {!fichaId && activa !== '/' && <h1 className="titulo-pantalla">{SECCIONES.find((s) => s.ruta === activa)?.nombre}</h1>}

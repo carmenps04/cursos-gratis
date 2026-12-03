@@ -111,7 +111,7 @@
     {
       "id": "fundae",
       "nombre": "Experiencia Fundae (Digitalízate)",
-      "url": "https://experiencia.fundae.es/",
+      "url": "https://experienciafundae.es/",
       "tipo_certificado": "variable",
       "coste_certificado": "gratis",
       "condiciones": "Formación pública gratuita. Digitalízate no exige requisitos de edad o residencia; otras líneas dependen de la situación laboral. El documento final varía según el curso.",
@@ -189,6 +189,16 @@
       "condiciones": "Cursos gratuitos; el certificado oficial de Alison se compra.",
       "incluir": false,
       "motivo_exclusion": "Certificado de pago",
+      "verificado_el": "2026-12-03"
+    },
+    {
+      "id": "greatlearning",
+      "nombre": "Great Learning Academy",
+      "url": "https://www.mygreatlearning.com/academy",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "condiciones": "Cuenta gratuita. Los cursos gratuitos de Great Learning Academy dan certificado de finalización al terminarlos. Los programas con universidades son de pago: excluidos.",
+      "incluir": true,
       "verificado_el": "2026-12-03"
     }
   ],
@@ -554,7 +564,7 @@
       "titulo": "Social Media Marketing",
       "resumen": "Estrategia de redes sociales: planificar contenidos, crear comunidad, publicar con constancia y medir los resultados.",
       "plataforma": "hubspot",
-      "url": "https://academy.hubspot.com/academy/public/courses/social-media",
+      "url": "https://academy.hubspot.com/courses/social-media",
       "url_exacta": true,
       "temas": [
         "marketing"
@@ -577,7 +587,7 @@
       "titulo": "Social Media Marketing Certification II",
       "resumen": "Segunda parte de la certificación de redes sociales: estrategia avanzada, contenido, publicidad social y análisis de resultados.",
       "plataforma": "hubspot",
-      "url": "https://academy.hubspot.com/academy/public/courses/social_media_ii",
+      "url": "https://academy.hubspot.com/courses/social_media_ii",
       "url_exacta": true,
       "temas": [
         "marketing"
@@ -600,7 +610,7 @@
       "titulo": "Digital Marketing",
       "resumen": "Fundamentos del marketing digital: web, SEO, contenidos, redes sociales, email y analítica, y cómo combinarlos en una estrategia.",
       "plataforma": "hubspot",
-      "url": "https://academy.hubspot.com/academy/public/courses/digital-marketing",
+      "url": "https://academy.hubspot.com/courses/digital-marketing",
       "url_exacta": true,
       "temas": [
         "marketing"
@@ -623,7 +633,7 @@
       "titulo": "Content Marketing",
       "resumen": "Cómo crear una estrategia de contenidos: ideas, redacción, formatos, distribución y medición para atraer y convertir audiencia.",
       "plataforma": "hubspot",
-      "url": "https://academy.hubspot.com/academy/public/courses/content-marketing",
+      "url": "https://academy.hubspot.com/courses/content-marketing",
       "url_exacta": true,
       "temas": [
         "marketing"
@@ -646,7 +656,7 @@
       "titulo": "Inbound",
       "resumen": "La metodología inbound: atraer, interactuar y deleitar a clientes con contenido útil en lugar de publicidad intrusiva.",
       "plataforma": "hubspot",
-      "url": "https://academy.hubspot.com/academy/public/courses/inbound",
+      "url": "https://academy.hubspot.com/courses/inbound",
       "url_exacta": true,
       "temas": [
         "marketing"
@@ -669,7 +679,7 @@
       "titulo": "Inbound Marketing Optimization",
       "resumen": "Optimización del marketing inbound con datos: pruebas, conversión, informes y mejora continua de campañas.",
       "plataforma": "hubspot",
-      "url": "https://academy.hubspot.com/academy/public/courses/inbound-marketing-optimization",
+      "url": "https://academy.hubspot.com/courses/inbound-marketing-optimization",
       "url_exacta": true,
       "temas": [
         "marketing",
@@ -693,7 +703,7 @@
       "titulo": "Digital Advertising",
       "resumen": "Publicidad digital: segmentación, anuncios en buscadores y redes sociales, presupuestos y medición del retorno.",
       "plataforma": "hubspot",
-      "url": "https://academy.hubspot.com/academy/public/courses/digital-advertising",
+      "url": "https://academy.hubspot.com/courses/digital-advertising",
       "url_exacta": true,
       "temas": [
         "marketing",
@@ -717,7 +727,7 @@
       "titulo": "Revenue Operations",
       "resumen": "Operaciones de ingresos (RevOps): alinear marketing, ventas y atención al cliente con procesos, datos y herramientas comunes.",
       "plataforma": "hubspot",
-      "url": "https://academy.hubspot.com/academy/public/courses/revenue-operations",
+      "url": "https://academy.hubspot.com/courses/revenue-operations",
       "url_exacta": true,
       "temas": [
         "empresa",
@@ -741,7 +751,7 @@
       "titulo": "Inbound Sales",
       "resumen": "Venta inbound: identificar, conectar, explorar y asesorar a clientes potenciales adaptando el proceso de venta al comprador.",
       "plataforma": "hubspot",
-      "url": "https://academy.hubspot.com/academy/public/courses/inbound-sales",
+      "url": "https://academy.hubspot.com/courses/inbound-sales",
       "url_exacta": true,
       "temas": [
         "empresa"
@@ -1125,7 +1135,7 @@
       "titulo": "Certificados Profesionales de Google con beca Fundae/SEPE (Análisis de Datos, IA, Gestión de Proyectos...)",
       "resumen": "Becas para hacer gratis Certificados Profesionales de Google (análisis de datos, IA, gestión de proyectos y otros) a través de Fundae/SEPE.",
       "plataforma": "fundae",
-      "url": "https://experiencia.fundae.es/",
+      "url": "https://experienciafundae.es/",
       "url_exacta": false,
       "temas": [
         "datos",
@@ -1228,7 +1238,7 @@
       "titulo": "Digitalízate (Experiencia Fundae)",
       "resumen": "Programa público de formación digital gratuita de Fundae con cursos de empresas tecnológicas (datos, IA, productividad y más).",
       "plataforma": "fundae",
-      "url": "https://experiencia.fundae.es/",
+      "url": "https://experienciafundae.es/",
       "url_exacta": false,
       "temas": [
         "datos",
@@ -2074,6 +2084,56 @@
       "precio": null,
       "valoracion": 4.6,
       "resenas": 15872
+    },
+    {
+      "id": "google-seguridad-ia",
+      "titulo": "Introducción a la seguridad en el mundo de la IA",
+      "resumen": "Cómo proteger el uso de la IA en una organización: riesgos propios de la IA, protección de datos, cumplimiento y el marco de seguridad SAIF de Google, con casos de cuatro sectores.",
+      "plataforma": "google",
+      "url": "https://www.skills.google/course_templates/1147",
+      "url_exacta": true,
+      "temas": [
+        "ciberseguridad_ia",
+        "ciberseguridad",
+        "ia"
+      ],
+      "idiomas": [
+        "es",
+        "en"
+      ],
+      "horas": 1,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": "Cuenta gratuita de Google Skills",
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Insignia digital de Google Cloud al completarlo."
+    },
+    {
+      "id": "greatlearning-vscode",
+      "titulo": "Free Visual Studio Code Course for Beginners",
+      "resumen": "Primeros pasos con VS Code: instalación, funciones principales, extensiones, atajos de teclado y ajustes del editor.",
+      "plataforma": "greatlearning",
+      "url": "https://www.mygreatlearning.com/academy/learn-for-free/courses/getting-started-with-visual-studio",
+      "url_exacta": true,
+      "temas": [
+        "vscode",
+        "programacion"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 1.5,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": "Cuenta gratuita de Great Learning",
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Certificado de finalización gratuito de Great Learning. Valoración media de los alumnos: 4,45 sobre 5."
     }
   ]
 }

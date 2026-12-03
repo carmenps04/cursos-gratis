@@ -67,12 +67,13 @@ export function Portada({ curso, plataformas, grande }: { curso: Curso; platafor
 }
 
 export function TarjetaCurso({
-  curso, cat, plataformas, prog,
+  curso, cat, plataformas, prog, pie,
 }: {
   curso: Curso
   cat: Catalogo
   plataformas: Map<string, Plataforma>
   prog: ApiProgreso
+  pie?: React.ReactNode
 }) {
   const guardado = prog.progreso[curso.id]
   const nombre = nombrePlataforma(curso.plataforma, plataformas)
@@ -103,6 +104,7 @@ export function TarjetaCurso({
           <small className="verificado">Verificado el {fmtFecha(curso.verificado_el)}</small>
         </div>
       </a>
+      {pie && <div className="tarjeta-pie">{pie}</div>}
       <button
         className={`btn-guardar ${guardado ? 'activo' : ''}`}
         onClick={() => prog.cambiarEstado(curso.id, guardado ? null : 'Guardado')}

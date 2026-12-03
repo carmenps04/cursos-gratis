@@ -7,6 +7,7 @@ import {
 } from '../datos'
 import { EtiquetaCert, EtiquetaPlazo, EtiquetaPrecio, Portada, Valoracion, horasTexto, idiomasTexto } from '../componentes'
 import { EditorProgreso } from './MisCursos'
+import { AnadirCalendario } from '../Calendario'
 
 export default function Ficha({ id, cat, prog }: { id: string; cat: Catalogo; prog: ApiProgreso }) {
   const curso = (cat.cursos ?? []).find((c) => c.id === id)
@@ -65,6 +66,7 @@ export default function Ficha({ id, cat, prog }: { id: string; cat: Catalogo; pr
       ) : (
         <p className="ayuda">Enlace: {SIN_DATO}</p>
       )}
+      <AnadirCalendario curso={curso} />
       {!exacta && <p className="ayuda">El enlace lleva a la plataforma; busca allí el curso por su título.</p>}
 
       <section className="resumen-curso">

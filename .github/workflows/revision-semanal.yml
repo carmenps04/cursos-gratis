@@ -1,0 +1,35 @@
+name: Revisión semanal del catálogo
+
+# Cada lunes revisa enlaces y plazos de cursos.json.
+# Si hay algo que revisar, abre (o actualiza) un issue y GitHub te avisa por correo.
+on:
+  schedule:
+    - cron: '0 7 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - id: revision
+        run: node scripts/revisar.mjs informe.md
+      - name: Publicar avisos en un issue
+        if: steps.revision.outputs.avisos == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TITULO="Revisión semanal del catálogo"
+          NUM=$(gh issue list --state open --search "\"$TITULO\" in:title" --json number -q '.[0].number')
+          if [ -n "$NUM" ]; then
+            gh issue comment "$NUM" --body-file informe.md
+          else
+            gh issue create --title "$TITULO" --body-file informe.md
+          fi

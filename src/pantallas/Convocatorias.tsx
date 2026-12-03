@@ -3,6 +3,7 @@ import type { ApiProgreso } from '../progreso'
 import { aFecha, cursosVisibles, diasHasta, estaCerrado, mapaPlataformas, ordenarCursos } from '../datos'
 import { TarjetaCurso } from '../componentes'
 import { CalendarioPlazos } from '../PanelLateral'
+import { AnadirCalendario } from '../Calendario'
 
 export default function Convocatorias({ cat, prog }: { cat: Catalogo; prog: ApiProgreso }) {
   const plataformas = mapaPlataformas(cat)
@@ -33,7 +34,7 @@ export default function Convocatorias({ cat, prog }: { cat: Catalogo; prog: ApiP
         <p className="vacio">No hay convocatorias en el catálogo.</p>
       ) : (
         <div className="lista">
-          {conv.map((c) => <TarjetaCurso key={c.id} curso={c} cat={cat} plataformas={plataformas} prog={prog} />)}
+          {conv.map((c) => <TarjetaCurso key={c.id} curso={c} cat={cat} plataformas={plataformas} prog={prog} pie={<AnadirCalendario curso={c} compacto />} />)}
         </div>
       )}
     </section>

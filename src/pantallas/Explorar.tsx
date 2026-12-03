@@ -27,6 +27,17 @@ const INICIAL: Filtros = {
 }
 
 type Pestana = 'todos' | 'guardados' | 'plazo'
+type Orden = 'plazo' | 'horas' | 'valoracion' | 'titulo'
+
+const ORDENES: [Orden, string][] = [['plazo', 'Plazo más cercano'], ['horas', 'Menos horas'], ['valoracion', 'Mejor valoración'], ['titulo', 'Título (A-Z)']]
+
+const horasDe = (c: Curso) => (typeof c.horas === 'number' ? c.horas : Infinity)
+const ORDENAR: Record<Orden, (a: Curso, b: Curso) => number> = {
+  plazo: ordenarCursos,
+  horas: (a, b) => horasDe(a) - horasDe(b) || ordenarCursos(a, b),
+  valoracion: (a, b) => (b.valoracion ?? 0) - (a.valoracion ?? 0) || (b.resenas ?? 0) - (a.resenas ?? 0) || ordenarCursos(a, b),
+  titulo: (a, b) => (a.titulo ?? '').localeCompare(b.titulo ?? '', 'es'),
+}
 
 // Los cursos de pago (oferta_pago y pago) nunca se mezclan con lo gratuito
 const esDePago = (c: Curso) => c.coste_certificado === 'oferta_pago' || c.coste_certificado === 'pago'
@@ -40,10 +51,17 @@ export default function Explorar({ cat, prog, texto }: { cat: Catalogo; prog: Ap
   const [f, setF] = useState<Filtros>(INICIAL)
   const [pestana, setPestana] = useState<Pestana>('todos')
   const [verFiltros, setVerFiltros] = useState(false)
+  const [orden, setOrden] = useState<Orden>('plazo')
   const set = <K extends keyof Filtros>(k: K, v: Filtros[K]) => setF((x) => ({ ...x, [k]: v }))
 
   const plataformas = useMemo(() => mapaPlataformas(cat), [cat])
   const base = useMemo(() => cursosVisibles(cat), [cat])
+
+  const temasRapidos = useMemo(() => {
+    const n = new Map<string, number>()
+    base.forEach((c) => (c.temas ?? []).forEach((t) => n.set(t, (n.get(t) ?? 0) + 1)))
+    return [...n.entries()].sort((a, b) => b[1] - a[1]).map(([t]) => t)
+  }, [base])
 
   const opciones = useMemo(() => ({
     temas: unicos(base.flatMap((c) => c.temas ?? [])).sort((a, b) => etiquetaTema(a).localeCompare(etiquetaTema(b), 'es')),
@@ -75,10 +93,10 @@ export default function Explorar({ cat, prog, texto }: { cat: Catalogo; prog: Ap
   const gratuitos = !f.verGratis ? [] : base
     .filter((c) => !esDePago(c))
     .filter(pasaComunes)
-    .sort(ordenarCursos)
+    .sort(ORDENAR[orden])
 
   const ofertas = f.verOfertas
-    ? base.filter(esDePago).filter(pasaComunes).sort((a, b) => (b.valoracion ?? 0) - (a.valoracion ?? 0) || (b.resenas ?? 0) - (a.resenas ?? 0))
+    ? base.filter(esDePago).filter(pasaComunes).sort(ORDENAR[orden === 'plazo' ? 'valoracion' : orden])
     : []
   const nOfertas = base.filter(esDePago).length
   const nGratuitos = base.filter((c) => !esDePago(c)).length
@@ -147,6 +165,20 @@ export default function Explorar({ cat, prog, texto }: { cat: Catalogo; prog: Ap
           </button>
         </div>
 
+        <div className="temas-rapidos" role="group" aria-label="Filtrar por tema">
+          <button className={!f.tema ? 'activo' : ''} onClick={() => set('tema', '')}>Todos los temas</button>
+          {temasRapidos.map((t) => (
+            <button key={t} className={f.tema === t ? 'activo' : ''} onClick={() => set('tema', f.tema === t ? '' : t)}>{etiquetaTema(t)}</button>
+          ))}
+        </div>
+
+        <label className="ordenar">
+          <span>Ordenar por</span>
+          <select value={orden} onChange={(e) => setOrden(e.target.value as Orden)}>
+            {ORDENES.map(([v, t]) => <option key={v} value={v}>{t}</option>)}
+          </select>
+        </label>
+
         {verFiltros && (
           <div className="filtros">
             <div className="rejilla-filtros">
@@ -191,7 +223,7 @@ export default function Explorar({ cat, prog, texto }: { cat: Catalogo; prog: Ap
         {f.verOfertas && (
           <section className="bloque-ofertas">
             <h2>Cursos de pago</h2>
-            <p className="ayuda">No son gratuitos: el certificado de Udemy solo se obtiene pagando el curso o con un cupón del 100 %. Solo se incluyen cursos muy bien valorados. Ordenados por valoración.</p>
+            <p className="ayuda">No son gratuitos: el certificado de Udemy solo se obtiene pagando el curso o con un cupón del 100 %. Solo se incluyen cursos muy bien valorados. </p>
             {ofertas.length === 0 ? (
               <p className="vacio">No hay cursos de pago con estos filtros.</p>
             ) : (
