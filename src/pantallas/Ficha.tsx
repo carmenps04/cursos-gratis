@@ -5,7 +5,7 @@ import {
   estaCerrado, etiquetaCoste, etiquetaEstado, etiquetaNivel, etiquetaTema, fmtFecha,
   mapaPlataformas, nombrePlataforma, textoLeyenda, txt, SIN_DATO,
 } from '../datos'
-import { EtiquetaCert, EtiquetaPlazo, EtiquetaPrecio, horasTexto, idiomasTexto } from '../componentes'
+import { EtiquetaCert, EtiquetaPlazo, EtiquetaPrecio, Portada, horasTexto, idiomasTexto } from '../componentes'
 import { EditorProgreso } from './MisCursos'
 
 export default function Ficha({ id, cat, prog }: { id: string; cat: Catalogo; prog: ApiProgreso }) {
@@ -49,6 +49,7 @@ export default function Ficha({ id, cat, prog }: { id: string; cat: Catalogo; pr
   return (
     <article className="ficha">
       <a href="#/" className="volver" onClick={(e) => { if (history.length > 1) { e.preventDefault(); history.back() } }}>← Volver</a>
+      <Portada curso={curso} plataformas={plataformas} grande />
       <h2>{txt(curso.titulo)}</h2>
       <div className="etiquetas">
         <EtiquetaCert cat={cat} tipo={curso.tipo_certificado} />
@@ -65,6 +66,12 @@ export default function Ficha({ id, cat, prog }: { id: string; cat: Catalogo; pr
       )}
       {!exacta && <p className="ayuda">El enlace lleva a la plataforma; busca allí el curso por su título.</p>}
 
+      <section className="resumen-curso">
+        <h3>De qué trata</h3>
+        <p>{txt(curso.resumen)}</p>
+      </section>
+
+      <h3 className="ficha-sub">Datos del curso</h3>
       <dl className="datos">
         {filas.map(([k, v]) => (
           <div key={k}>

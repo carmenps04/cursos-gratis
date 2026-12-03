@@ -17,6 +17,7 @@ La app **no busca en internet por sí sola**. Lee un catálogo (`public/cursos.j
 
 - `public/cursos.json` es la única fuente del catálogo. La app lo carga con `fetch` y **nunca lo modifica**.
 - Respetar exactamente los nombres de campos y valores del archivo (`tipo_certificado`, `coste_certificado`, `estado`, etc.). Los textos para mostrar están en `leyenda`.
+- Cada curso lleva un `resumen`: una o dos frases en español sobre de qué trata. Al añadir cursos nuevos hay que escribirlo.
 - Si falta un campo o vale `null`, la app lo muestra como «Sin dato» y no se rompe.
 - Las plataformas con `"incluir": false` no aparecen en las búsquedas, pero sí en la pantalla Plataformas con su `motivo_exclusion`.
 - Si `url_exacta` es `false`, el botón dice «Ir a la plataforma» en vez de «Ir al curso».
@@ -33,6 +34,7 @@ La app **no busca en internet por sí sola**. Lee un catálogo (`public/cursos.j
 - Tarjeta de curso: título, plataforma, horas, idioma, etiqueta de certificado (con un color por tipo), fecha de «verificado el» y botón para guardar.
 
 ### 2. Ficha del curso
+- Resumen «De qué trata» (`resumen`) al principio.
 - Todos los campos, notas y requisitos.
 - Botón al curso o a la plataforma.
 - Selector de estado personal (ver pantalla 3).

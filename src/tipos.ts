@@ -4,6 +4,7 @@
 export interface Curso {
   id: string
   titulo?: string | null
+  resumen?: string | null
   plataforma?: string | null
   url?: string | null
   url_exacta?: boolean | null

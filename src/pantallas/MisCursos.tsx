@@ -3,6 +3,7 @@ import type { Catalogo } from '../tipos'
 import { ESTADOS_PERSONALES, type EstadoPersonal } from '../tipos'
 import type { ApiProgreso } from '../progreso'
 import { mapaPlataformas, nombrePlataforma, txt } from '../datos'
+import { ActividadReciente } from '../PanelLateral'
 
 const TERMINADOS: EstadoPersonal[] = ['Terminado', 'Certificado descargado', 'Publicado en LinkedIn']
 
@@ -83,6 +84,7 @@ export default function MisCursos({ cat, prog }: { cat: Catalogo; prog: ApiProgr
   }
 
   return (
+    <div className="con-lateral">
     <section>
       <div className="resumen">
         <div><strong>{terminadosAnio.length}</strong><span>terminados en {anio}</span></div>
@@ -142,5 +144,7 @@ export default function MisCursos({ cat, prog }: { cat: Catalogo; prog: ApiProgr
       )}
       <p className="ayuda">Tu progreso se guarda solo en este navegador. Exporta una copia de vez en cuando.</p>
     </section>
+    <aside><ActividadReciente cat={cat} prog={prog} max={10} /></aside>
+    </div>
   )
 }

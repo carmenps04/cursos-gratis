@@ -2,6 +2,7 @@ import type { Catalogo } from '../tipos'
 import type { ApiProgreso } from '../progreso'
 import { aFecha, cursosVisibles, diasHasta, estaCerrado, mapaPlataformas, ordenarCursos } from '../datos'
 import { TarjetaCurso } from '../componentes'
+import { CalendarioPlazos } from '../PanelLateral'
 
 export default function Convocatorias({ cat, prog }: { cat: Catalogo; prog: ApiProgreso }) {
   const plataformas = mapaPlataformas(cat)
@@ -21,6 +22,7 @@ export default function Convocatorias({ cat, prog }: { cat: Catalogo; prog: ApiP
   const sinFecha = conv.filter((c) => !aFecha(c.plazo_inscripcion)).length
 
   return (
+    <div className="con-lateral">
     <section>
       <p className="ayuda">Cursos con plazas o plazo de inscripción, ordenados por fecha de cierre.</p>
       {urgentes.length > 0 && (
@@ -35,5 +37,7 @@ export default function Convocatorias({ cat, prog }: { cat: Catalogo; prog: ApiP
         </div>
       )}
     </section>
+    <aside><CalendarioPlazos cat={cat} /></aside>
+    </div>
   )
 }

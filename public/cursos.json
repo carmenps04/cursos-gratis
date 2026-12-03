@@ -268,6 +268,7 @@
     {
       "id": "anthropic-ai-fluency",
       "titulo": "AI Fluency: Framework & Foundations",
+      "resumen": "Marco para trabajar con IA de forma eficaz, ética y segura: cuándo delegar en la IA, cómo describir bien las tareas, cómo evaluar sus respuestas y cómo usarla con responsabilidad.",
       "plataforma": "anthropic",
       "url": "https://anthropic.skilljar.com/ai-fluency-framework-foundations",
       "url_exacta": true,
@@ -290,6 +291,7 @@
     {
       "id": "anthropic-claude-101",
       "titulo": "Claude 101",
+      "resumen": "Introducción práctica a Claude: qué puede hacer, cómo escribirle buenas instrucciones y cómo usarlo en tareas del día a día y del trabajo.",
       "plataforma": "anthropic",
       "url": "https://anthropic.skilljar.com/",
       "url_exacta": false,
@@ -312,6 +314,7 @@
     {
       "id": "anthropic-claude-code-101",
       "titulo": "Claude Code 101",
+      "resumen": "Primeros pasos con Claude Code, el asistente de programación de Anthropic que trabaja en la terminal: instalación, flujo de trabajo y buenas prácticas.",
       "plataforma": "anthropic",
       "url": "https://anthropic.skilljar.com/",
       "url_exacta": false,
@@ -335,6 +338,7 @@
     {
       "id": "anthropic-claude-code-in-action",
       "titulo": "Claude Code in Action",
+      "resumen": "Uso avanzado de Claude Code en proyectos reales: contexto del proyecto, herramientas, automatizaciones e integración en el flujo de desarrollo.",
       "plataforma": "anthropic",
       "url": "https://anthropic.skilljar.com/",
       "url_exacta": false,
@@ -358,6 +362,7 @@
     {
       "id": "anthropic-cowork",
       "titulo": "Introduction to Claude Cowork",
+      "resumen": "Introducción a Claude Cowork para delegar tareas de oficina y conocimiento (documentos, archivos, investigación) en Claude dentro del escritorio.",
       "plataforma": "anthropic",
       "url": "https://anthropic.skilljar.com/",
       "url_exacta": false,
@@ -381,6 +386,7 @@
     {
       "id": "anthropic-api",
       "titulo": "Building with the Claude API",
+      "resumen": "Cómo crear aplicaciones con la API de Claude: peticiones, ingeniería de prompts, uso de herramientas, RAG y evaluación de resultados.",
       "plataforma": "anthropic",
       "url": "https://anthropic.skilljar.com/",
       "url_exacta": false,
@@ -404,6 +410,7 @@
     {
       "id": "anthropic-mcp",
       "titulo": "Introduction to Model Context Protocol",
+      "resumen": "Qué es el Model Context Protocol (MCP) y cómo crear servidores y clientes que conectan Claude con herramientas y datos externos.",
       "plataforma": "anthropic",
       "url": "https://anthropic.skilljar.com/",
       "url_exacta": false,
@@ -427,6 +434,7 @@
     {
       "id": "anthropic-educators",
       "titulo": "AI Fluency for educators",
+      "resumen": "Versión del marco AI Fluency pensada para docentes: cómo usar la IA en la preparación de clases y en la práctica educativa con criterio.",
       "plataforma": "anthropic",
       "url": "https://anthropic.skilljar.com/",
       "url_exacta": false,
@@ -450,6 +458,7 @@
     {
       "id": "anthropic-teaching",
       "titulo": "Teaching AI Fluency",
+      "resumen": "Cómo enseñar AI Fluency a otras personas: materiales y enfoques para llevar el marco al aula o a la formación.",
       "plataforma": "anthropic",
       "url": "https://anthropic.skilljar.com/",
       "url_exacta": false,
@@ -473,6 +482,7 @@
     {
       "id": "anthropic-students",
       "titulo": "AI Fluency for students",
+      "resumen": "AI Fluency aplicado al estudio: usar la IA para aprender, investigar y hacer trabajos de forma honesta y eficaz.",
       "plataforma": "anthropic",
       "url": "https://anthropic.skilljar.com/",
       "url_exacta": false,
@@ -495,6 +505,7 @@
     {
       "id": "anthropic-capabilities",
       "titulo": "AI Capabilities and Limitations",
+      "resumen": "Qué hacen bien los modelos de IA y en qué fallan: capacidades, límites y cómo tenerlos en cuenta al usarlos.",
       "plataforma": "anthropic",
       "url": "https://anthropic.skilljar.com/",
       "url_exacta": false,
@@ -517,6 +528,7 @@
     {
       "id": "anthropic-small-business",
       "titulo": "AI Fluency for Small Businesses",
+      "resumen": "AI Fluency para pequeñas empresas: identificar tareas del negocio en las que la IA ahorra tiempo y aplicarla con seguridad.",
       "plataforma": "anthropic",
       "url": "https://anthropic.skilljar.com/",
       "url_exacta": false,
@@ -540,6 +552,7 @@
     {
       "id": "hubspot-social-media",
       "titulo": "Social Media Marketing",
+      "resumen": "Estrategia de redes sociales: planificar contenidos, crear comunidad, publicar con constancia y medir los resultados.",
       "plataforma": "hubspot",
       "url": "https://academy.hubspot.com/academy/public/courses/social-media",
       "url_exacta": true,
@@ -562,6 +575,7 @@
     {
       "id": "hubspot-social-media-ii",
       "titulo": "Social Media Marketing Certification II",
+      "resumen": "Segunda parte de la certificación de redes sociales: estrategia avanzada, contenido, publicidad social y análisis de resultados.",
       "plataforma": "hubspot",
       "url": "https://academy.hubspot.com/academy/public/courses/social_media_ii",
       "url_exacta": true,
@@ -584,6 +598,7 @@
     {
       "id": "hubspot-digital-marketing",
       "titulo": "Digital Marketing",
+      "resumen": "Fundamentos del marketing digital: web, SEO, contenidos, redes sociales, email y analítica, y cómo combinarlos en una estrategia.",
       "plataforma": "hubspot",
       "url": "https://academy.hubspot.com/academy/public/courses/digital-marketing",
       "url_exacta": true,
@@ -606,6 +621,7 @@
     {
       "id": "hubspot-content-marketing",
       "titulo": "Content Marketing",
+      "resumen": "Cómo crear una estrategia de contenidos: ideas, redacción, formatos, distribución y medición para atraer y convertir audiencia.",
       "plataforma": "hubspot",
       "url": "https://academy.hubspot.com/academy/public/courses/content-marketing",
       "url_exacta": true,
@@ -628,6 +644,7 @@
     {
       "id": "hubspot-inbound",
       "titulo": "Inbound",
+      "resumen": "La metodología inbound: atraer, interactuar y deleitar a clientes con contenido útil en lugar de publicidad intrusiva.",
       "plataforma": "hubspot",
       "url": "https://academy.hubspot.com/academy/public/courses/inbound",
       "url_exacta": true,
@@ -650,6 +667,7 @@
     {
       "id": "hubspot-inbound-optimization",
       "titulo": "Inbound Marketing Optimization",
+      "resumen": "Optimización del marketing inbound con datos: pruebas, conversión, informes y mejora continua de campañas.",
       "plataforma": "hubspot",
       "url": "https://academy.hubspot.com/academy/public/courses/inbound-marketing-optimization",
       "url_exacta": true,
@@ -673,6 +691,7 @@
     {
       "id": "hubspot-digital-advertising",
       "titulo": "Digital Advertising",
+      "resumen": "Publicidad digital: segmentación, anuncios en buscadores y redes sociales, presupuestos y medición del retorno.",
       "plataforma": "hubspot",
       "url": "https://academy.hubspot.com/academy/public/courses/digital-advertising",
       "url_exacta": true,
@@ -696,6 +715,7 @@
     {
       "id": "hubspot-revops",
       "titulo": "Revenue Operations",
+      "resumen": "Operaciones de ingresos (RevOps): alinear marketing, ventas y atención al cliente con procesos, datos y herramientas comunes.",
       "plataforma": "hubspot",
       "url": "https://academy.hubspot.com/academy/public/courses/revenue-operations",
       "url_exacta": true,
@@ -719,6 +739,7 @@
     {
       "id": "hubspot-inbound-sales",
       "titulo": "Inbound Sales",
+      "resumen": "Venta inbound: identificar, conectar, explorar y asesorar a clientes potenciales adaptando el proceso de venta al comprador.",
       "plataforma": "hubspot",
       "url": "https://academy.hubspot.com/academy/public/courses/inbound-sales",
       "url_exacta": true,
@@ -741,6 +762,7 @@
     {
       "id": "kaggle-intro-programming",
       "titulo": "Intro to Programming",
+      "resumen": "Primeros pasos en programación con Python desde cero: variables, funciones, tipos de datos y condicionales, con ejercicios en el navegador.",
       "plataforma": "kaggle",
       "url": "https://www.kaggle.com/learn/intro-to-programming",
       "url_exacta": true,
@@ -763,6 +785,7 @@
     {
       "id": "kaggle-python",
       "titulo": "Python",
+      "resumen": "Python para ciencia de datos: sintaxis, funciones, listas, bucles, cadenas, diccionarios y uso de librerías.",
       "plataforma": "kaggle",
       "url": "https://www.kaggle.com/learn/python",
       "url_exacta": true,
@@ -786,6 +809,7 @@
     {
       "id": "kaggle-pandas",
       "titulo": "Pandas",
+      "resumen": "Manejo de datos con pandas: crear, leer, filtrar, agrupar, ordenar y combinar tablas de datos en Python.",
       "plataforma": "kaggle",
       "url": "https://www.kaggle.com/learn/pandas",
       "url_exacta": true,
@@ -809,6 +833,7 @@
     {
       "id": "kaggle-data-visualization",
       "titulo": "Data Visualization",
+      "resumen": "Visualización de datos con seaborn: gráficos de líneas, barras, mapas de calor, dispersión y distribuciones para contar historias con datos.",
       "plataforma": "kaggle",
       "url": "https://www.kaggle.com/learn/data-visualization",
       "url_exacta": true,
@@ -832,6 +857,7 @@
     {
       "id": "kaggle-intro-sql",
       "titulo": "Intro to SQL",
+      "resumen": "Fundamentos de SQL con BigQuery: SELECT, WHERE, GROUP BY, ORDER BY y JOIN para consultar grandes conjuntos de datos.",
       "plataforma": "kaggle",
       "url": "https://www.kaggle.com/learn/intro-to-sql",
       "url_exacta": true,
@@ -854,6 +880,7 @@
     {
       "id": "kaggle-advanced-sql",
       "titulo": "Advanced SQL",
+      "resumen": "SQL avanzado: tipos de JOIN, UNION, funciones analíticas (de ventana), datos anidados y consultas eficientes.",
       "plataforma": "kaggle",
       "url": "https://www.kaggle.com/learn/advanced-sql",
       "url_exacta": true,
@@ -876,6 +903,7 @@
     {
       "id": "kaggle-data-cleaning",
       "titulo": "Data Cleaning",
+      "resumen": "Limpieza de datos: valores ausentes, escalado y normalización, fechas, codificación de caracteres y datos inconsistentes.",
       "plataforma": "kaggle",
       "url": "https://www.kaggle.com/learn/data-cleaning",
       "url_exacta": true,
@@ -899,6 +927,7 @@
     {
       "id": "kaggle-intro-ml",
       "titulo": "Intro to Machine Learning",
+      "resumen": "Introducción al aprendizaje automático: construir, validar y mejorar modelos (árboles de decisión y random forest) con Python.",
       "plataforma": "kaggle",
       "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
       "url_exacta": true,
@@ -923,6 +952,7 @@
     {
       "id": "fcc-data-analysis-python",
       "titulo": "Data Analysis with Python",
+      "resumen": "Análisis de datos con Python usando NumPy, pandas, Matplotlib y Seaborn; la certificación se consigue completando proyectos prácticos.",
       "plataforma": "freecodecamp",
       "url": "https://www.freecodecamp.org/learn",
       "url_exacta": false,
@@ -947,6 +977,7 @@
     {
       "id": "fcc-ml-python",
       "titulo": "Machine Learning with Python",
+      "resumen": "Aprendizaje automático con Python y TensorFlow: redes neuronales y modelos prácticos; la certificación se consigue completando proyectos.",
       "plataforma": "freecodecamp",
       "url": "https://www.freecodecamp.org/learn",
       "url_exacta": false,
@@ -971,6 +1002,7 @@
     {
       "id": "ibm-agile-explorer",
       "titulo": "Agile Explorer",
+      "resumen": "Introducción a la metodología ágil: valores y principios, Scrum, Kanban y trabajo en equipos ágiles.",
       "plataforma": "ibm",
       "url": "https://skillsbuild.org/",
       "url_exacta": false,
@@ -995,6 +1027,7 @@
     {
       "id": "ms-agents-foundry",
       "titulo": "Get started developing agents in Microsoft Foundry",
+      "resumen": "Evaluación práctica para demostrar que sabes crear y configurar agentes de IA en Microsoft Foundry.",
       "plataforma": "microsoft",
       "url": "https://learn.microsoft.com/credentials/applied-skills/get-started-developing-agents-in-microsoft-foundry",
       "url_exacta": true,
@@ -1017,6 +1050,7 @@
     {
       "id": "ms-pl-7001",
       "titulo": "Applied Skills PL-7001: Create and manage canvas apps (Power Apps)",
+      "resumen": "Evaluación práctica para demostrar que sabes crear y gestionar aplicaciones de lienzo (canvas apps) con Power Apps, sin apenas programar.",
       "plataforma": "microsoft",
       "url": "https://learn.microsoft.com/credentials/applied-skills",
       "url_exacta": false,
@@ -1040,6 +1074,7 @@
     {
       "id": "ms-pl-7002",
       "titulo": "Applied Skills PL-7002: Automatizaciones low-code (Power Automate)",
+      "resumen": "Evaluación práctica para demostrar que sabes automatizar procesos con flujos low-code en Power Automate.",
       "plataforma": "microsoft",
       "url": "https://learn.microsoft.com/credentials/applied-skills",
       "url_exacta": false,
@@ -1062,6 +1097,7 @@
     {
       "id": "google-skillshop",
       "titulo": "Cursos de Skillshop (Google Ads, Google Analytics...)",
+      "resumen": "Cursos y certificaciones de herramientas de Google para marketing y medición: Google Ads, Google Analytics, YouTube y otras.",
       "plataforma": "google",
       "url": "https://skillshop.withgoogle.com/",
       "url_exacta": false,
@@ -1087,6 +1123,7 @@
     {
       "id": "google-becas-fundae",
       "titulo": "Certificados Profesionales de Google con beca Fundae/SEPE (Análisis de Datos, IA, Gestión de Proyectos...)",
+      "resumen": "Becas para hacer gratis Certificados Profesionales de Google (análisis de datos, IA, gestión de proyectos y otros) a través de Fundae/SEPE.",
       "plataforma": "fundae",
       "url": "https://experiencia.fundae.es/",
       "url_exacta": false,
@@ -1111,6 +1148,7 @@
     {
       "id": "santander-acceso-directo",
       "titulo": "Cursos de acceso directo de Santander Open Academy",
+      "resumen": "Catálogo de cursos online gratuitos de Santander Open Academy sin proceso de selección: tecnología, idiomas, habilidades y herramientas digitales.",
       "plataforma": "santander",
       "url": "https://www.santanderopenacademy.com/",
       "url_exacta": false,
@@ -1137,6 +1175,7 @@
     {
       "id": "santander-coursera-2026",
       "titulo": "Santander | Coursera: 100.000 plazas (80 cursos, 12 meses)",
+      "resumen": "Convocatoria de Santander y Coursera: plazas gratuitas para hacer cursos de Coursera (IA, datos, liderazgo y más) durante 12 meses con certificado.",
       "plataforma": "santander",
       "url": "https://www.santander.com/es/sala-de-comunicacion/notas-de-prensa/2026/09/santander-y-coursera-ofrecen-100000-plazas-de-formacion-gratuita-en-ia-datos-o-liderazgo-ante-la-transformacion-del-mercado-laboral",
       "url_exacta": true,
@@ -1162,6 +1201,7 @@
     {
       "id": "sae-granada",
       "titulo": "Oferta del SAE con certificado de profesionalidad (Granada)",
+      "resumen": "Cursos del Servicio Andaluz de Empleo en Granada que dan certificado de profesionalidad oficial; muchos son presenciales y dependen de la situación laboral.",
       "plataforma": "sae",
       "url": "https://www.juntadeandalucia.es/servicioandaluzdeempleo",
       "url_exacta": false,
@@ -1186,6 +1226,7 @@
     {
       "id": "fundae-digitalizate",
       "titulo": "Digitalízate (Experiencia Fundae)",
+      "resumen": "Programa público de formación digital gratuita de Fundae con cursos de empresas tecnológicas (datos, IA, productividad y más).",
       "plataforma": "fundae",
       "url": "https://experiencia.fundae.es/",
       "url_exacta": false,
@@ -1222,6 +1263,7 @@
       "notas": null,
       "id": "santander-python-intro",
       "titulo": "Introducción a la programación con Python",
+      "resumen": "Curso introductorio para aprender a programar en Python: sintaxis básica, variables, estructuras de control y funciones.",
       "temas": [
         "programacion",
         "datos"
@@ -1245,6 +1287,7 @@
       "notas": null,
       "id": "santander-business-english",
       "titulo": "Business English: Listening and Communication skills",
+      "resumen": "Inglés de negocios: mejorar la comprensión oral y la comunicación en situaciones profesionales.",
       "temas": [
         "idiomas"
       ],
@@ -1255,6 +1298,7 @@
     {
       "id": "cisco-intro-cybersecurity",
       "titulo": "Introduction to Cybersecurity",
+      "resumen": "Introducción a la ciberseguridad: amenazas y ataques más comunes, cómo protegerte en internet, cómo se protegen las organizaciones y salidas profesionales.",
       "plataforma": "cisco",
       "url": "https://www.netacad.com/courses/introduction-to-cybersecurity",
       "url_exacta": true,
@@ -1278,6 +1322,7 @@
     {
       "id": "cisco-ethical-hacker",
       "titulo": "Ethical Hacker",
+      "resumen": "Hacking ético y pruebas de penetración: planificar una auditoría, recopilar información, explotar vulnerabilidades y redactar el informe, con laboratorios prácticos.",
       "plataforma": "cisco",
       "url": "https://www.netacad.com/courses/ethical-hacker",
       "url_exacta": true,
@@ -1301,6 +1346,7 @@
     {
       "id": "cisco-intro-data-science",
       "titulo": "Introduction to Data Science",
+      "resumen": "Introducción a la ciencia de datos: cómo los datos transforman el mundo, el ciclo de análisis y las profesiones relacionadas.",
       "plataforma": "cisco",
       "url": "https://www.netacad.com/courses/introduction-data-science",
       "url_exacta": true,
@@ -1325,6 +1371,7 @@
     {
       "id": "cisco-data-analytics-essentials",
       "titulo": "Data Analytics Essentials",
+      "resumen": "Herramientas básicas del analista de datos: transformar y visualizar datos con Excel, consultar bases de datos con SQL y crear visualizaciones en Tableau.",
       "plataforma": "cisco",
       "url": "https://www.netacad.com/courses/data-analytics-essentials",
       "url_exacta": true,
@@ -1350,6 +1397,7 @@
     {
       "id": "ibm-cybersecurity-fundamentals",
       "titulo": "Cybersecurity Fundamentals",
+      "resumen": "Fundamentos de ciberseguridad: atacantes y sus tácticas, ingeniería social, cómo prevenir, detectar y responder a ataques, e impacto de la IA en la seguridad.",
       "plataforma": "ibm",
       "url": "https://skillsbuild.org/learning-catalog?q=Cybersecurity+Fundamentals",
       "url_exacta": false,
@@ -1372,6 +1420,7 @@
     {
       "id": "ibm-data-fundamentals",
       "titulo": "Data Fundamentals",
+      "resumen": "Conceptos y métodos de la ciencia de datos, con práctica guiada para limpiar, refinar y visualizar datos en IBM Watson Studio.",
       "plataforma": "ibm",
       "url": "https://skillsbuild.org/learning-catalog?q=Data+Fundamentals",
       "url_exacta": false,
@@ -1395,6 +1444,7 @@
     {
       "id": "ms-secure-ai-solutions",
       "titulo": "Applied Skills: Secure AI solutions in the cloud",
+      "resumen": "Evaluación práctica para demostrar que sabes proteger soluciones de IA en la nube de Azure: identidades, acceso, datos y configuración segura.",
       "plataforma": "microsoft",
       "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/secure-ai-solutions-in-the-cloud/",
       "url_exacta": true,
@@ -1419,6 +1469,7 @@
     {
       "id": "ms-github-secret-scanning",
       "titulo": "Applied Skills: Manage GitHub secret scanning by using GitHub Copilot",
+      "resumen": "Evaluación práctica para demostrar que sabes detectar y gestionar secretos expuestos en repositorios (secret scanning) con ayuda de GitHub Copilot.",
       "plataforma": "microsoft",
       "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/manage-github-secret-scanning-by-using-github-copilot/",
       "url_exacta": true,
@@ -1443,6 +1494,7 @@
     {
       "id": "ms-github-copilot-dev",
       "titulo": "Applied Skills: Accelerate AI-assisted development by using GitHub Copilot",
+      "resumen": "Evaluación práctica para demostrar que sabes acelerar el desarrollo de software con GitHub Copilot: generar, explicar y mejorar código.",
       "plataforma": "microsoft",
       "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/accelerate-app-development-by-using-github-copilot/",
       "url_exacta": true,
@@ -1467,6 +1519,7 @@
     {
       "id": "ms-github-issues-copilot",
       "titulo": "Applied Skills: Resolve GitHub issues by using GitHub Copilot",
+      "resumen": "Evaluación práctica para demostrar que sabes resolver issues de GitHub con ayuda de GitHub Copilot, del análisis del problema a la corrección.",
       "plataforma": "microsoft",
       "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/resolve-github-issues-by-using-github-copilot/",
       "url_exacta": true,
@@ -1491,6 +1544,7 @@
     {
       "id": "ms-csharp-vscode",
       "titulo": "Applied Skills: Get started with classes, properties, and methods in C#",
+      "resumen": "Evaluación práctica en Visual Studio Code para demostrar que sabes crear clases, propiedades y métodos en C#.",
       "plataforma": "microsoft",
       "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-with-classes-properties-and-methods-in-c-sharp/",
       "url_exacta": true,
@@ -1514,6 +1568,7 @@
     {
       "id": "ms-cloud-security-basics",
       "titulo": "Applied Skills: Get started with cloud security and monitoring tasks",
+      "resumen": "Evaluación práctica de seguridad en Azure para principiantes: proteger recursos, revisar configuraciones y supervisar su estado.",
       "plataforma": "microsoft",
       "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-with-cloud-security-and-monitoring-tasks/",
       "url_exacta": true,
@@ -1536,6 +1591,7 @@
     {
       "id": "fcc-relational-databases",
       "titulo": "Relational Databases Certification",
+      "resumen": "Bases de datos relacionales con PostgreSQL y SQL, más las herramientas del día a día del programador: VS Code, terminal (Bash) y Git; con cinco proyectos y examen.",
       "plataforma": "freecodecamp",
       "url": "https://www.freecodecamp.org/learn/relational-databases-v9/",
       "url_exacta": true,
@@ -1561,6 +1617,7 @@
     {
       "id": "santander-power-bi-intermedio",
       "titulo": "Power BI Intermedio: Análisis y modelado de datos",
+      "resumen": "Power BI de nivel intermedio: preparar datos con Power Query, crear medidas con DAX y construir modelos de datos para hacer dashboards profesionales.",
       "plataforma": "santander",
       "url": "https://app.santanderopenacademy.com/es/course/power-bi-intermediate-data-analysis-and-modeling",
       "url_exacta": true,
