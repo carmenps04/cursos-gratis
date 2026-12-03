@@ -80,7 +80,7 @@ main { padding: 1rem 1rem calc(var(--nav-movil) + 1.5rem + env(safe-area-inset-b
 .dashboard-derecha { display: none; }
 @media (min-width: 1280px) {
   .dashboard { grid-template-columns: minmax(0, 1fr) 320px; align-items: start; }
-  .dashboard-derecha { display: flex; flex-direction: column; gap: 1.25rem; position: sticky; top: 90px; }
+  .dashboard-derecha { display: flex; flex-direction: column; gap: 1.25rem; position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow-y: auto; overscroll-behavior: contain; padding: 2px 4px 12px; margin: -2px -4px 0; scrollbar-width: thin; }
 }
 
 .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; margin-bottom: 1.5rem; }
@@ -230,7 +230,7 @@ select:focus, .campo input:focus, textarea:focus { outline: 2px solid var(--azul
 .con-lateral { display: grid; gap: 1.5rem; }
 @media (min-width: 1100px) {
   .con-lateral { grid-template-columns: minmax(0, 1fr) 320px; align-items: start; }
-  .con-lateral > aside { position: sticky; top: 90px; }
+  .con-lateral > aside { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow-y: auto; overscroll-behavior: contain; padding: 2px 4px 12px; scrollbar-width: thin; }
 }
 
 /* ---------- Ficha ---------- */
