@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import type { Catalogo, Curso } from '../tipos'
 import type { ApiProgreso } from '../progreso'
 import {
-  cursosVisibles, diasHasta, estaCerrado, etiquetaCoste, etiquetaEstado, etiquetaIdioma, etiquetaNivel,
+  cursosVisibles, diasHasta, estaCerrado, etiquetaEstado, etiquetaIdioma, etiquetaNivel,
   etiquetaTema, etiquetaTipoCert, mapaPlataformas, nombrePlataforma, ordenarCursos,
 } from '../datos'
 import { TarjetaCurso } from '../componentes'
@@ -13,7 +13,7 @@ type Filtros = {
   tema: string
   plataforma: string
   tipo: string
-  costes: string[]
+  verGratis: boolean
   idioma: string
   nivel: string
   estado: string
@@ -22,7 +22,7 @@ type Filtros = {
 }
 
 const INICIAL: Filtros = {
-  tema: '', plataforma: '', tipo: '', costes: ['gratis'], idioma: '', nivel: '', estado: '',
+  tema: '', plataforma: '', tipo: '', verGratis: true, idioma: '', nivel: '', estado: '',
   verCerrados: false, verOfertas: false,
 }
 
@@ -49,8 +49,6 @@ export default function Explorar({ cat, prog, texto }: { cat: Catalogo; prog: Ap
     temas: unicos(base.flatMap((c) => c.temas ?? [])).sort((a, b) => etiquetaTema(a).localeCompare(etiquetaTema(b), 'es')),
     plataformas: unicos(base.map((c) => c.plataforma)),
     tipos: unicos([...Object.keys(cat.leyenda?.tipo_certificado ?? {}), ...base.map((c) => c.tipo_certificado)]),
-    // oferta_pago tiene su propio filtro y nunca se mezcla con lo gratuito
-    costes: unicos([...Object.keys(cat.leyenda?.coste_certificado ?? {}), ...base.map((c) => c.coste_certificado)]).filter((c) => c !== 'oferta_pago' && c !== 'pago'),
     idiomas: unicos(base.flatMap((c) => c.idiomas ?? [])),
     niveles: unicos(base.map((c) => c.nivel)),
     estados: unicos([...Object.keys(cat.leyenda?.estado ?? {}), ...base.map((c) => c.estado)]),
@@ -74,9 +72,8 @@ export default function Explorar({ cat, prog, texto }: { cat: Catalogo; prog: Ap
     return true
   }
 
-  const gratuitos = base
+  const gratuitos = !f.verGratis ? [] : base
     .filter((c) => !esDePago(c))
-    .filter((c) => f.costes.includes(c.coste_certificado ?? ''))
     .filter(pasaComunes)
     .sort(ordenarCursos)
 
@@ -84,6 +81,7 @@ export default function Explorar({ cat, prog, texto }: { cat: Catalogo; prog: Ap
     ? base.filter(esDePago).filter(pasaComunes).sort((a, b) => (b.valoracion ?? 0) - (a.valoracion ?? 0) || (b.resenas ?? 0) - (a.resenas ?? 0))
     : []
   const nOfertas = base.filter(esDePago).length
+  const nGratuitos = base.filter((c) => !esDePago(c)).length
   const nCerrados = base.filter(estaCerrado).length
 
   // Datos de las tarjetas de resumen
@@ -98,7 +96,7 @@ export default function Explorar({ cat, prog, texto }: { cat: Catalogo; prog: Ap
   const nConPlazo = base.filter((c) => c.plazo_inscripcion).length
 
   const activos = [f.tema, f.plataforma, f.tipo, f.idioma, f.nivel, f.estado].filter(Boolean).length
-    + (f.costes.length === 1 && f.costes[0] === 'gratis' ? 0 : 1) + (f.verCerrados ? 1 : 0) + (f.verOfertas ? 1 : 0)
+    + (f.verGratis ? 0 : 1) + (f.verCerrados ? 1 : 0) + (f.verOfertas ? 1 : 0)
 
   const Select = ({ k, etiqueta, valores, mostrar }: { k: 'tema' | 'plataforma' | 'tipo' | 'idioma' | 'nivel' | 'estado'; etiqueta: string; valores: string[]; mostrar: (v: string) => string }) => (
     <label className="campo" key={k}>
@@ -160,33 +158,27 @@ export default function Explorar({ cat, prog, texto }: { cat: Catalogo; prog: Ap
               {Select({ k: 'estado', etiqueta: 'Estado', valores: opciones.estados, mostrar: etiquetaEstado })}
             </div>
             <fieldset className="costes">
-              <legend>Coste del certificado</legend>
-              {opciones.costes.map((c) => (
-                <label key={c} className="chip-check" title={cat.leyenda?.coste_certificado?.[c] ?? ''}>
-                  <input
-                    type="checkbox"
-                    checked={f.costes.includes(c)}
-                    onChange={(e) => set('costes', e.target.checked ? [...f.costes, c] : f.costes.filter((x) => x !== c))}
-                  />
-                  {etiquetaCoste(c)}
-                </label>
-              ))}
+              <legend>Coste</legend>
+              <label className="chip-check" title="Todos los cursos gratuitos (también los que piden cupón o solicitud)">
+                <input type="checkbox" checked={f.verGratis} onChange={(e) => set('verGratis', e.target.checked)} />
+                Gratis ({nGratuitos})
+              </label>
+              <label className="chip-check oferta" title="Se muestran en una sección aparte, nunca mezclados con los gratis">
+                <input type="checkbox" checked={f.verOfertas} onChange={(e) => set('verOfertas', e.target.checked)} />
+                De pago ({nOfertas})
+              </label>
             </fieldset>
             <div className="interruptores">
               <label className="chip-check">
                 <input type="checkbox" checked={f.verCerrados} onChange={(e) => set('verCerrados', e.target.checked)} />
                 Mostrar convocatorias cerradas ({nCerrados})
               </label>
-              <label className="chip-check oferta">
-                <input type="checkbox" checked={f.verOfertas} onChange={(e) => set('verOfertas', e.target.checked)} />
-                Ver cursos de pago aparte ({nOfertas})
-              </label>
             </div>
             {activos > 0 && <button className="btn-secundario" onClick={() => setF(INICIAL)}>Restablecer filtros</button>}
           </div>
         )}
 
-        {gratuitos.length === 0 ? (
+        {!f.verGratis ? (!f.verOfertas && <p className="vacio">Marca «Gratis» o «De pago» en Filtros para ver cursos.</p>) : gratuitos.length === 0 ? (
           <p className="vacio">
             {pestana === 'guardados' && nGuardados === 0 ? 'Aún no has guardado ningún curso. Pulsa el marcador de una tarjeta para guardarlo.' : 'No hay cursos con estos filtros.'}
           </p>
