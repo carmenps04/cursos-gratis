@@ -129,6 +129,16 @@
       "verificado_el": "2026-12-03"
     },
     {
+      "id": "cisco",
+      "nombre": "Cisco Networking Academy",
+      "url": "https://www.netacad.com/",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "condiciones": "Cuenta gratuita. Cursos a tu ritmo con insignia digital de Cisco al completar el curso y su examen final. Algunos cursos solo se ofrecen con instructor en una academia, y las certificaciones de Cisco con examen (CCST, CCNA) son de pago: excluidas.",
+      "incluir": true,
+      "verificado_el": "2026-12-03"
+    },
+    {
       "id": "udemy",
       "nombre": "Udemy",
       "url": "https://www.udemy.com/",
@@ -208,16 +218,16 @@
       "duda": "Hace semanas de acceso gratuito puntuales con certificación; vigilar fechas."
     },
     {
-      "nombre": "Cisco Networking Academy",
-      "duda": "Sin comprobar."
-    },
-    {
       "nombre": "Great Learning Academy",
       "duda": "Sin comprobar."
     },
     {
       "nombre": "Semrush Academy",
       "duda": "Sin comprobar."
+    },
+    {
+      "nombre": "Fortinet Training Institute (NSE 1 / Certified Fundamentals)",
+      "duda": "La formación es gratuita y Credly indica coste gratuito, pero la página de la certificación no dice el precio del examen; comprobar antes de añadirla."
     }
   ],
   "fuentes_dinamicas": [
@@ -780,7 +790,8 @@
       "url": "https://www.kaggle.com/learn/pandas",
       "url_exacta": true,
       "temas": [
-        "datos"
+        "datos",
+        "data_science"
       ],
       "idiomas": [
         "en"
@@ -802,7 +813,8 @@
       "url": "https://www.kaggle.com/learn/data-visualization",
       "url_exacta": true,
       "temas": [
-        "datos"
+        "datos",
+        "data_science"
       ],
       "idiomas": [
         "en"
@@ -868,7 +880,8 @@
       "url": "https://www.kaggle.com/learn/data-cleaning",
       "url_exacta": true,
       "temas": [
-        "datos"
+        "datos",
+        "data_science"
       ],
       "idiomas": [
         "en"
@@ -891,7 +904,8 @@
       "url_exacta": true,
       "temas": [
         "datos",
-        "ia"
+        "ia",
+        "data_science"
       ],
       "idiomas": [
         "en"
@@ -914,7 +928,8 @@
       "url_exacta": false,
       "temas": [
         "datos",
-        "programacion"
+        "programacion",
+        "data_science"
       ],
       "idiomas": [
         "en"
@@ -937,7 +952,8 @@
       "url_exacta": false,
       "temas": [
         "datos",
-        "ia"
+        "ia",
+        "data_science"
       ],
       "idiomas": [
         "en"
@@ -1235,6 +1251,338 @@
       "idiomas": [
         "en"
       ]
+    },
+    {
+      "id": "cisco-intro-cybersecurity",
+      "titulo": "Introduction to Cybersecurity",
+      "plataforma": "cisco",
+      "url": "https://www.netacad.com/courses/introduction-to-cybersecurity",
+      "url_exacta": true,
+      "temas": [
+        "ciberseguridad"
+      ],
+      "idiomas": [
+        "es",
+        "en"
+      ],
+      "horas": 6,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "A tu ritmo, 7 laboratorios. Insignia digital de Cisco al completar el curso y el examen final."
+    },
+    {
+      "id": "cisco-ethical-hacker",
+      "titulo": "Ethical Hacker",
+      "plataforma": "cisco",
+      "url": "https://www.netacad.com/courses/ethical-hacker",
+      "url_exacta": true,
+      "temas": [
+        "ciberseguridad"
+      ],
+      "idiomas": [
+        "es",
+        "en"
+      ],
+      "horas": 70,
+      "nivel": "intermedio",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "A tu ritmo, 34 laboratorios. Insignia digital de Cisco al completarlo."
+    },
+    {
+      "id": "cisco-intro-data-science",
+      "titulo": "Introduction to Data Science",
+      "plataforma": "cisco",
+      "url": "https://www.netacad.com/courses/introduction-data-science",
+      "url_exacta": true,
+      "temas": [
+        "data_science",
+        "datos"
+      ],
+      "idiomas": [
+        "es",
+        "en"
+      ],
+      "horas": 6,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "A tu ritmo, 5 laboratorios. Insignia digital de Cisco al completarlo."
+    },
+    {
+      "id": "cisco-data-analytics-essentials",
+      "titulo": "Data Analytics Essentials",
+      "plataforma": "cisco",
+      "url": "https://www.netacad.com/courses/data-analytics-essentials",
+      "url_exacta": true,
+      "temas": [
+        "herramientas_analisis",
+        "dashboards",
+        "datos"
+      ],
+      "idiomas": [
+        "es",
+        "en"
+      ],
+      "horas": 30,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Excel, SQL y Tableau; 29 laboratorios y un portafolio de análisis. Insignia digital de Cisco al completarlo."
+    },
+    {
+      "id": "ibm-cybersecurity-fundamentals",
+      "titulo": "Cybersecurity Fundamentals",
+      "plataforma": "ibm",
+      "url": "https://skillsbuild.org/learning-catalog?q=Cybersecurity+Fundamentals",
+      "url_exacta": false,
+      "temas": [
+        "ciberseguridad"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "intermedio",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Duración indicada: 3-10 h. Credencial en Credly; hay que aprobar la evaluación final con un 80 % o más. Incluye cómo afecta la IA a la ciberseguridad."
+    },
+    {
+      "id": "ibm-data-fundamentals",
+      "titulo": "Data Fundamentals",
+      "plataforma": "ibm",
+      "url": "https://skillsbuild.org/learning-catalog?q=Data+Fundamentals",
+      "url_exacta": false,
+      "temas": [
+        "data_science",
+        "datos"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "intermedio",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Duración indicada: 3-10 h. Credencial en Credly; incluye simulaciones de limpieza y visualización de datos."
+    },
+    {
+      "id": "ms-secure-ai-solutions",
+      "titulo": "Applied Skills: Secure AI solutions in the cloud",
+      "plataforma": "microsoft",
+      "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/secure-ai-solutions-in-the-cloud/",
+      "url_exacta": true,
+      "temas": [
+        "ciberseguridad_ia",
+        "ciberseguridad",
+        "ia"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "intermedio",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Evaluación práctica en laboratorio, gratuita."
+    },
+    {
+      "id": "ms-github-secret-scanning",
+      "titulo": "Applied Skills: Manage GitHub secret scanning by using GitHub Copilot",
+      "plataforma": "microsoft",
+      "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/manage-github-secret-scanning-by-using-github-copilot/",
+      "url_exacta": true,
+      "temas": [
+        "github",
+        "ciberseguridad",
+        "ia"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "intermedio",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Evaluación práctica en laboratorio, gratuita."
+    },
+    {
+      "id": "ms-github-copilot-dev",
+      "titulo": "Applied Skills: Accelerate AI-assisted development by using GitHub Copilot",
+      "plataforma": "microsoft",
+      "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/accelerate-app-development-by-using-github-copilot/",
+      "url_exacta": true,
+      "temas": [
+        "github",
+        "ia",
+        "programacion"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "intermedio",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Evaluación práctica en laboratorio, gratuita."
+    },
+    {
+      "id": "ms-github-issues-copilot",
+      "titulo": "Applied Skills: Resolve GitHub issues by using GitHub Copilot",
+      "plataforma": "microsoft",
+      "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/resolve-github-issues-by-using-github-copilot/",
+      "url_exacta": true,
+      "temas": [
+        "github",
+        "ia",
+        "programacion"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "intermedio",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Evaluación práctica en laboratorio, gratuita."
+    },
+    {
+      "id": "ms-csharp-vscode",
+      "titulo": "Applied Skills: Get started with classes, properties, and methods in C#",
+      "plataforma": "microsoft",
+      "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-with-classes-properties-and-methods-in-c-sharp/",
+      "url_exacta": true,
+      "temas": [
+        "vscode",
+        "programacion"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Evaluación práctica en laboratorio con Visual Studio Code, gratuita."
+    },
+    {
+      "id": "ms-cloud-security-basics",
+      "titulo": "Applied Skills: Get started with cloud security and monitoring tasks",
+      "plataforma": "microsoft",
+      "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-with-cloud-security-and-monitoring-tasks/",
+      "url_exacta": true,
+      "temas": [
+        "ciberseguridad"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Evaluación práctica en laboratorio (Azure), gratuita."
+    },
+    {
+      "id": "fcc-relational-databases",
+      "titulo": "Relational Databases Certification",
+      "plataforma": "freecodecamp",
+      "url": "https://www.freecodecamp.org/learn/relational-databases-v9/",
+      "url_exacta": true,
+      "temas": [
+        "datos",
+        "programacion",
+        "vscode",
+        "github"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Incluye VS Code, Bash, SQL/PostgreSQL y Git. Cinco proyectos y examen final."
+    },
+    {
+      "id": "santander-power-bi-intermedio",
+      "titulo": "Power BI Intermedio: Análisis y modelado de datos",
+      "plataforma": "santander",
+      "url": "https://app.santanderopenacademy.com/es/course/power-bi-intermediate-data-analysis-and-modeling",
+      "url_exacta": true,
+      "temas": [
+        "powerbi",
+        "dashboards",
+        "herramientas_analisis",
+        "datos"
+      ],
+      "idiomas": [
+        "es",
+        "en"
+      ],
+      "horas": 8,
+      "nivel": "intermedio",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "convocatoria",
+      "requisitos": "Mayor de 16 años, de cualquier país; plazas ilimitadas con acceso directo",
+      "plazo_inscripcion": "2026-12-31",
+      "verificado_el": "2026-12-03",
+      "notas": "Power Query, DAX y modelado de datos para crear dashboards. Certificado al terminar."
     }
   ]
 }

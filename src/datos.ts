@@ -94,8 +94,11 @@ export const etiquetaIdioma = (c: string) => IDIOMAS[c] ?? c.toUpperCase()
 const TEMAS: Record<string, string> = {
   ia: 'IA', programacion: 'Programación', productividad: 'Productividad', docencia: 'Docencia',
   empresa: 'Empresa', marketing: 'Marketing', datos: 'Datos', publicidad: 'Publicidad', idiomas: 'Idiomas',
+  dashboards: 'Dashboards', powerbi: 'Power BI', ciberseguridad: 'Ciberseguridad',
+  ciberseguridad_ia: 'Ciberseguridad en apps con IA', github: 'Git y GitHub', vscode: 'VS Code',
+  herramientas_analisis: 'Herramientas de análisis', data_science: 'Data science',
 }
-export const etiquetaTema = (t: string) => TEMAS[t] ?? t.charAt(0).toUpperCase() + t.slice(1)
+export const etiquetaTema = (t: string) => TEMAS[t] ?? (t.charAt(0).toUpperCase() + t.slice(1)).replace(/_/g, ' ')
 
 const NIVELES: Record<string, string> = { inicial: 'Inicial', intermedio: 'Intermedio', avanzado: 'Avanzado', variable: 'Variable' }
 export const etiquetaNivel = (n?: string | null) => (n ? NIVELES[n] ?? n : SIN_DATO)

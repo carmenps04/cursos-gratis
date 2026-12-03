@@ -38,7 +38,7 @@ export default function Explorar({ cat, prog }: { cat: Catalogo; prog: ApiProgre
   const base = useMemo(() => cursosVisibles(cat), [cat])
 
   const opciones = useMemo(() => ({
-    temas: unicos(base.flatMap((c) => c.temas ?? [])),
+    temas: unicos(base.flatMap((c) => c.temas ?? [])).sort((a, b) => etiquetaTema(a).localeCompare(etiquetaTema(b), 'es')),
     plataformas: unicos(base.map((c) => c.plataforma)),
     tipos: unicos([...Object.keys(cat.leyenda?.tipo_certificado ?? {}), ...base.map((c) => c.tipo_certificado)]),
     // oferta_pago tiene su propio filtro y nunca se mezcla con lo gratuito
