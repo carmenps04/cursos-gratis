@@ -21,6 +21,10 @@
       "convocatoria": "Plazas o plazo de inscripción",
       "dinamico": "Cambia a diario (cupones, ofertas); se busca, no se cataloga",
       "por_verificar": "Hay datos contradictorios o sin comprobar"
+    },
+    "campos_opcionales": {
+      "precio": "Número en euros. Solo para oferta_pago o pago; si no existe, la app muestra 'Sin dato'",
+      "caduca": "Fecha AAAA-MM-DD en la que deja de valer un cupón u oferta (Fase 2)"
     }
   },
   "plataformas": [
@@ -179,29 +183,62 @@
     }
   ],
   "pendientes_de_verificar": [
-    { "nombre": "MiríadaX", "duda": "Una fuente antigua indica que el certificado de superación cuesta unos 40 euros; comprobar si sigue así." },
-    { "nombre": "Elements of AI (Universidad de Helsinki)", "duda": "Fuentes contradictorias: unas dicen certificado gratuito y otras de pago (unos 50 euros)." },
-    { "nombre": "UNED Abierta", "duda": "Emite credenciales; falta comprobar coste y condiciones actuales." },
-    { "nombre": "Domestika", "duda": "Ofertas frecuentes y valoraciones; comprobar si da certificado y en qué condiciones." },
-    { "nombre": "LinkedIn Learning", "duda": "Suscripción con prueba gratuita; comprobar si el certificado se mantiene al cancelar." },
-    { "nombre": "DataCamp", "duda": "Hace semanas de acceso gratuito puntuales con certificación; vigilar fechas." },
-    { "nombre": "Cisco Networking Academy", "duda": "Sin comprobar." },
-    { "nombre": "Great Learning Academy", "duda": "Sin comprobar." },
-    { "nombre": "Semrush Academy", "duda": "Sin comprobar." }
+    {
+      "nombre": "MiríadaX",
+      "duda": "Una fuente antigua indica que el certificado de superación cuesta unos 40 euros; comprobar si sigue así."
+    },
+    {
+      "nombre": "Elements of AI (Universidad de Helsinki)",
+      "duda": "Fuentes contradictorias: unas dicen certificado gratuito y otras de pago (unos 50 euros)."
+    },
+    {
+      "nombre": "UNED Abierta",
+      "duda": "Emite credenciales; falta comprobar coste y condiciones actuales."
+    },
+    {
+      "nombre": "Domestika",
+      "duda": "Ofertas frecuentes y valoraciones; comprobar si da certificado y en qué condiciones."
+    },
+    {
+      "nombre": "LinkedIn Learning",
+      "duda": "Suscripción con prueba gratuita; comprobar si el certificado se mantiene al cancelar."
+    },
+    {
+      "nombre": "DataCamp",
+      "duda": "Hace semanas de acceso gratuito puntuales con certificación; vigilar fechas."
+    },
+    {
+      "nombre": "Cisco Networking Academy",
+      "duda": "Sin comprobar."
+    },
+    {
+      "nombre": "Great Learning Academy",
+      "duda": "Sin comprobar."
+    },
+    {
+      "nombre": "Semrush Academy",
+      "duda": "Sin comprobar."
+    }
   ],
   "fuentes_dinamicas": [
     {
       "id": "udemy-cupones",
       "plataforma": "udemy",
       "descripcion": "Cupones del 100 % en cursos de pago con buenas valoraciones. Se buscan cada semana y caducan en pocos días.",
-      "criterios_minimos": { "valoracion_min": 4.4, "resenas_min": 500 },
+      "criterios_minimos": {
+        "valoracion_min": 4.4,
+        "resenas_min": 500
+      },
       "como_buscar": "Buscar cupones 100 % de la semana en los temas de interés y comprobar en udemy.com que el precio final es 0 y que el curso no es solo de tests de práctica."
     },
     {
       "id": "udemy-ofertas",
       "plataforma": "udemy",
       "descripcion": "Rebajas generales de Udemy (cursos de pago a precio reducido). Se muestran aparte, nunca mezcladas con lo gratuito.",
-      "criterios_minimos": { "valoracion_min": 4.5, "resenas_min": 1000 },
+      "criterios_minimos": {
+        "valoracion_min": 4.5,
+        "resenas_min": 1000
+      },
       "como_buscar": "Vigilar las campañas de rebajas de Udemy y anotar precio, fecha de fin y valoración."
     },
     {
@@ -218,54 +255,986 @@
     }
   ],
   "cursos": [
-    { "id": "anthropic-ai-fluency", "titulo": "AI Fluency: Framework & Foundations", "plataforma": "anthropic", "url": "https://anthropic.skilljar.com/ai-fluency-framework-foundations", "url_exacta": true, "temas": ["ia"], "idiomas": ["en"], "horas": null, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": "Certificado tras la evaluación final." },
-    { "id": "anthropic-claude-101", "titulo": "Claude 101", "plataforma": "anthropic", "url": "https://anthropic.skilljar.com/", "url_exacta": false, "temas": ["ia"], "idiomas": ["en"], "horas": null, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "anthropic-claude-code-101", "titulo": "Claude Code 101", "plataforma": "anthropic", "url": "https://anthropic.skilljar.com/", "url_exacta": false, "temas": ["ia", "programacion"], "idiomas": ["en"], "horas": null, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "anthropic-claude-code-in-action", "titulo": "Claude Code in Action", "plataforma": "anthropic", "url": "https://anthropic.skilljar.com/", "url_exacta": false, "temas": ["ia", "programacion"], "idiomas": ["en"], "horas": null, "nivel": "intermedio", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "anthropic-cowork", "titulo": "Introduction to Claude Cowork", "plataforma": "anthropic", "url": "https://anthropic.skilljar.com/", "url_exacta": false, "temas": ["ia", "productividad"], "idiomas": ["en"], "horas": null, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "anthropic-api", "titulo": "Building with the Claude API", "plataforma": "anthropic", "url": "https://anthropic.skilljar.com/", "url_exacta": false, "temas": ["ia", "programacion"], "idiomas": ["en"], "horas": null, "nivel": "intermedio", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": "Conocimientos de programación", "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "anthropic-mcp", "titulo": "Introduction to Model Context Protocol", "plataforma": "anthropic", "url": "https://anthropic.skilljar.com/", "url_exacta": false, "temas": ["ia", "programacion"], "idiomas": ["en"], "horas": null, "nivel": "intermedio", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": "Conocimientos de programación", "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "anthropic-educators", "titulo": "AI Fluency for educators", "plataforma": "anthropic", "url": "https://anthropic.skilljar.com/", "url_exacta": false, "temas": ["ia", "docencia"], "idiomas": ["en"], "horas": null, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "anthropic-teaching", "titulo": "Teaching AI Fluency", "plataforma": "anthropic", "url": "https://anthropic.skilljar.com/", "url_exacta": false, "temas": ["ia", "docencia"], "idiomas": ["en"], "horas": null, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "anthropic-students", "titulo": "AI Fluency for students", "plataforma": "anthropic", "url": "https://anthropic.skilljar.com/", "url_exacta": false, "temas": ["ia"], "idiomas": ["en"], "horas": null, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "anthropic-capabilities", "titulo": "AI Capabilities and Limitations", "plataforma": "anthropic", "url": "https://anthropic.skilljar.com/", "url_exacta": false, "temas": ["ia"], "idiomas": ["en"], "horas": null, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "anthropic-small-business", "titulo": "AI Fluency for Small Businesses", "plataforma": "anthropic", "url": "https://anthropic.skilljar.com/", "url_exacta": false, "temas": ["ia", "empresa"], "idiomas": ["en"], "horas": null, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-
-    { "id": "hubspot-social-media", "titulo": "Social Media Marketing", "plataforma": "hubspot", "url": "https://academy.hubspot.com/academy/public/courses/social-media", "url_exacta": true, "temas": ["marketing"], "idiomas": ["en"], "horas": 5, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": "Comprobar si hay versión en español." },
-    { "id": "hubspot-social-media-ii", "titulo": "Social Media Marketing Certification II", "plataforma": "hubspot", "url": "https://academy.hubspot.com/academy/public/courses/social_media_ii", "url_exacta": true, "temas": ["marketing"], "idiomas": ["en"], "horas": 3, "nivel": "intermedio", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "hubspot-digital-marketing", "titulo": "Digital Marketing", "plataforma": "hubspot", "url": "https://academy.hubspot.com/academy/public/courses/digital-marketing", "url_exacta": true, "temas": ["marketing"], "idiomas": ["en"], "horas": 3, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "hubspot-content-marketing", "titulo": "Content Marketing", "plataforma": "hubspot", "url": "https://academy.hubspot.com/academy/public/courses/content-marketing", "url_exacta": true, "temas": ["marketing"], "idiomas": ["en"], "horas": 8, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "hubspot-inbound", "titulo": "Inbound", "plataforma": "hubspot", "url": "https://academy.hubspot.com/academy/public/courses/inbound", "url_exacta": true, "temas": ["marketing"], "idiomas": ["en"], "horas": 3, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "hubspot-inbound-optimization", "titulo": "Inbound Marketing Optimization", "plataforma": "hubspot", "url": "https://academy.hubspot.com/academy/public/courses/inbound-marketing-optimization", "url_exacta": true, "temas": ["marketing", "datos"], "idiomas": ["en"], "horas": 5, "nivel": "intermedio", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "hubspot-digital-advertising", "titulo": "Digital Advertising", "plataforma": "hubspot", "url": "https://academy.hubspot.com/academy/public/courses/digital-advertising", "url_exacta": true, "temas": ["marketing", "publicidad"], "idiomas": ["en"], "horas": 4, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "hubspot-revops", "titulo": "Revenue Operations", "plataforma": "hubspot", "url": "https://academy.hubspot.com/academy/public/courses/revenue-operations", "url_exacta": true, "temas": ["empresa", "datos"], "idiomas": ["en"], "horas": 7, "nivel": "intermedio", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "hubspot-inbound-sales", "titulo": "Inbound Sales", "plataforma": "hubspot", "url": "https://academy.hubspot.com/academy/public/courses/inbound-sales", "url_exacta": true, "temas": ["empresa"], "idiomas": ["en"], "horas": 3, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-
-    { "id": "kaggle-intro-programming", "titulo": "Intro to Programming", "plataforma": "kaggle", "url": "https://www.kaggle.com/learn/intro-to-programming", "url_exacta": true, "temas": ["programacion"], "idiomas": ["en"], "horas": null, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": "La mayoría de cursos de Kaggle duran entre 3 y 8 horas." },
-    { "id": "kaggle-python", "titulo": "Python", "plataforma": "kaggle", "url": "https://www.kaggle.com/learn/python", "url_exacta": true, "temas": ["programacion", "datos"], "idiomas": ["en"], "horas": null, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "kaggle-pandas", "titulo": "Pandas", "plataforma": "kaggle", "url": "https://www.kaggle.com/learn/pandas", "url_exacta": true, "temas": ["datos"], "idiomas": ["en"], "horas": null, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": "Curso de Python previo", "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "kaggle-data-visualization", "titulo": "Data Visualization", "plataforma": "kaggle", "url": "https://www.kaggle.com/learn/data-visualization", "url_exacta": true, "temas": ["datos"], "idiomas": ["en"], "horas": null, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "kaggle-intro-sql", "titulo": "Intro to SQL", "plataforma": "kaggle", "url": "https://www.kaggle.com/learn/intro-to-sql", "url_exacta": true, "temas": ["datos"], "idiomas": ["en"], "horas": null, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "kaggle-advanced-sql", "titulo": "Advanced SQL", "plataforma": "kaggle", "url": "https://www.kaggle.com/learn/advanced-sql", "url_exacta": true, "temas": ["datos"], "idiomas": ["en"], "horas": null, "nivel": "intermedio", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": "Intro to SQL", "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "kaggle-data-cleaning", "titulo": "Data Cleaning", "plataforma": "kaggle", "url": "https://www.kaggle.com/learn/data-cleaning", "url_exacta": true, "temas": ["datos"], "idiomas": ["en"], "horas": null, "nivel": "intermedio", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "kaggle-intro-ml", "titulo": "Intro to Machine Learning", "plataforma": "kaggle", "url": "https://www.kaggle.com/learn/intro-to-machine-learning", "url_exacta": true, "temas": ["datos", "ia"], "idiomas": ["en"], "horas": 3, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": "Python básico", "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-
-    { "id": "fcc-data-analysis-python", "titulo": "Data Analysis with Python", "plataforma": "freecodecamp", "url": "https://www.freecodecamp.org/learn", "url_exacta": false, "temas": ["datos", "programacion"], "idiomas": ["en"], "horas": null, "nivel": "intermedio", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": "Certificación por proyectos; muchas horas (las fuentes no coinciden en cuántas)." },
-    { "id": "fcc-ml-python", "titulo": "Machine Learning with Python", "plataforma": "freecodecamp", "url": "https://www.freecodecamp.org/learn", "url_exacta": false, "temas": ["datos", "ia"], "idiomas": ["en"], "horas": null, "nivel": "avanzado", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-
-    { "id": "ibm-agile-explorer", "titulo": "Agile Explorer", "plataforma": "ibm", "url": "https://skillsbuild.org/", "url_exacta": false, "temas": ["empresa", "productividad"], "idiomas": ["en", "es"], "horas": 7, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": "Credencial en Credly." },
-
-    { "id": "ms-agents-foundry", "titulo": "Get started developing agents in Microsoft Foundry", "plataforma": "microsoft", "url": "https://learn.microsoft.com/credentials/applied-skills/get-started-developing-agents-in-microsoft-foundry", "url_exacta": true, "temas": ["ia"], "idiomas": ["en"], "horas": null, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": "Evaluación práctica en laboratorio." },
-    { "id": "ms-pl-7001", "titulo": "Applied Skills PL-7001: Create and manage canvas apps (Power Apps)", "plataforma": "microsoft", "url": "https://learn.microsoft.com/credentials/applied-skills", "url_exacta": false, "temas": ["productividad", "datos"], "idiomas": ["en"], "horas": null, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-    { "id": "ms-pl-7002", "titulo": "Applied Skills PL-7002: Automatizaciones low-code (Power Automate)", "plataforma": "microsoft", "url": "https://learn.microsoft.com/credentials/applied-skills", "url_exacta": false, "temas": ["productividad"], "idiomas": ["en"], "horas": null, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": null },
-
-    { "id": "google-skillshop", "titulo": "Cursos de Skillshop (Google Ads, Google Analytics...)", "plataforma": "google", "url": "https://skillshop.withgoogle.com/", "url_exacta": false, "temas": ["marketing", "publicidad", "datos"], "idiomas": ["es", "en"], "horas": null, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": null, "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": "Entrada agrupada: desglosar por curso en la próxima actualización." },
-    { "id": "google-becas-fundae", "titulo": "Certificados Profesionales de Google con beca Fundae/SEPE (Análisis de Datos, IA, Gestión de Proyectos...)", "plataforma": "fundae", "url": "https://experiencia.fundae.es/", "url_exacta": false, "temas": ["datos", "ia", "empresa"], "idiomas": ["es"], "horas": null, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis_con_solicitud", "estado": "convocatoria", "requisitos": "Residir en España y ser mayor de 18", "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": "Si te dan plaza, hay siete días para aceptarla." },
-
-    { "id": "santander-acceso-directo", "titulo": "Cursos de acceso directo de Santander Open Academy", "plataforma": "santander", "url": "https://www.santanderopenacademy.com/", "url_exacta": false, "temas": ["ia", "datos", "empresa", "idiomas"], "idiomas": ["es", "en"], "horas": null, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis", "estado": "disponible", "requisitos": "Mayor de 18", "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": "Entrada agrupada: desglosar por curso en la próxima actualización." },
-    { "id": "santander-coursera-2026", "titulo": "Santander | Coursera: 100.000 plazas (80 cursos, 12 meses)", "plataforma": "santander", "url": "https://www.santander.com/es/sala-de-comunicacion/notas-de-prensa/2026/09/santander-y-coursera-ofrecen-100000-plazas-de-formacion-gratuita-en-ia-datos-o-liderazgo-ante-la-transformacion-del-mercado-laboral", "url_exacta": true, "temas": ["ia", "datos", "empresa"], "idiomas": ["es", "en"], "horas": null, "nivel": "inicial", "tipo_certificado": "empresa_universidad", "coste_certificado": "gratis_con_solicitud", "estado": "convocatoria", "requisitos": "Mayor de 18 y residente en uno de los 12 países", "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": "Plazo de inscripción sin comprobar: revisar antes de que cierre." },
-
-    { "id": "sae-granada", "titulo": "Oferta del SAE con certificado de profesionalidad (Granada)", "plataforma": "sae", "url": "https://www.juntadeandalucia.es/servicioandaluzdeempleo", "url_exacta": false, "temas": ["empresa", "marketing", "datos"], "idiomas": ["es"], "horas": null, "nivel": "variable", "tipo_certificado": "oficial_es", "coste_certificado": "gratis", "estado": "convocatoria", "requisitos": "Según situación laboral; muchos presenciales", "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": "Entrada agrupada; se rellena con la búsqueda semanal." },
-    { "id": "fundae-digitalizate", "titulo": "Digitalízate (Experiencia Fundae)", "plataforma": "fundae", "url": "https://experiencia.fundae.es/", "url_exacta": false, "temas": ["datos", "ia", "productividad"], "idiomas": ["es"], "horas": null, "nivel": "variable", "tipo_certificado": "variable", "coste_certificado": "gratis", "estado": "disponible", "requisitos": "Sin requisitos de edad ni residencia", "plazo_inscripcion": null, "verificado_el": "2026-12-03", "notas": "Comprobar en cada curso qué documento se obtiene." }
+    {
+      "id": "anthropic-ai-fluency",
+      "titulo": "AI Fluency: Framework & Foundations",
+      "plataforma": "anthropic",
+      "url": "https://anthropic.skilljar.com/ai-fluency-framework-foundations",
+      "url_exacta": true,
+      "temas": [
+        "ia"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Certificado tras la evaluación final."
+    },
+    {
+      "id": "anthropic-claude-101",
+      "titulo": "Claude 101",
+      "plataforma": "anthropic",
+      "url": "https://anthropic.skilljar.com/",
+      "url_exacta": false,
+      "temas": [
+        "ia"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "anthropic-claude-code-101",
+      "titulo": "Claude Code 101",
+      "plataforma": "anthropic",
+      "url": "https://anthropic.skilljar.com/",
+      "url_exacta": false,
+      "temas": [
+        "ia",
+        "programacion"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "anthropic-claude-code-in-action",
+      "titulo": "Claude Code in Action",
+      "plataforma": "anthropic",
+      "url": "https://anthropic.skilljar.com/",
+      "url_exacta": false,
+      "temas": [
+        "ia",
+        "programacion"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "intermedio",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "anthropic-cowork",
+      "titulo": "Introduction to Claude Cowork",
+      "plataforma": "anthropic",
+      "url": "https://anthropic.skilljar.com/",
+      "url_exacta": false,
+      "temas": [
+        "ia",
+        "productividad"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "anthropic-api",
+      "titulo": "Building with the Claude API",
+      "plataforma": "anthropic",
+      "url": "https://anthropic.skilljar.com/",
+      "url_exacta": false,
+      "temas": [
+        "ia",
+        "programacion"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "intermedio",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": "Conocimientos de programación",
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "anthropic-mcp",
+      "titulo": "Introduction to Model Context Protocol",
+      "plataforma": "anthropic",
+      "url": "https://anthropic.skilljar.com/",
+      "url_exacta": false,
+      "temas": [
+        "ia",
+        "programacion"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "intermedio",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": "Conocimientos de programación",
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "anthropic-educators",
+      "titulo": "AI Fluency for educators",
+      "plataforma": "anthropic",
+      "url": "https://anthropic.skilljar.com/",
+      "url_exacta": false,
+      "temas": [
+        "ia",
+        "docencia"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "anthropic-teaching",
+      "titulo": "Teaching AI Fluency",
+      "plataforma": "anthropic",
+      "url": "https://anthropic.skilljar.com/",
+      "url_exacta": false,
+      "temas": [
+        "ia",
+        "docencia"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "anthropic-students",
+      "titulo": "AI Fluency for students",
+      "plataforma": "anthropic",
+      "url": "https://anthropic.skilljar.com/",
+      "url_exacta": false,
+      "temas": [
+        "ia"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "anthropic-capabilities",
+      "titulo": "AI Capabilities and Limitations",
+      "plataforma": "anthropic",
+      "url": "https://anthropic.skilljar.com/",
+      "url_exacta": false,
+      "temas": [
+        "ia"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "anthropic-small-business",
+      "titulo": "AI Fluency for Small Businesses",
+      "plataforma": "anthropic",
+      "url": "https://anthropic.skilljar.com/",
+      "url_exacta": false,
+      "temas": [
+        "ia",
+        "empresa"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "hubspot-social-media",
+      "titulo": "Social Media Marketing",
+      "plataforma": "hubspot",
+      "url": "https://academy.hubspot.com/academy/public/courses/social-media",
+      "url_exacta": true,
+      "temas": [
+        "marketing"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 5,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Comprobar si hay versión en español."
+    },
+    {
+      "id": "hubspot-social-media-ii",
+      "titulo": "Social Media Marketing Certification II",
+      "plataforma": "hubspot",
+      "url": "https://academy.hubspot.com/academy/public/courses/social_media_ii",
+      "url_exacta": true,
+      "temas": [
+        "marketing"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 3,
+      "nivel": "intermedio",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "hubspot-digital-marketing",
+      "titulo": "Digital Marketing",
+      "plataforma": "hubspot",
+      "url": "https://academy.hubspot.com/academy/public/courses/digital-marketing",
+      "url_exacta": true,
+      "temas": [
+        "marketing"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 3,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "hubspot-content-marketing",
+      "titulo": "Content Marketing",
+      "plataforma": "hubspot",
+      "url": "https://academy.hubspot.com/academy/public/courses/content-marketing",
+      "url_exacta": true,
+      "temas": [
+        "marketing"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 8,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "hubspot-inbound",
+      "titulo": "Inbound",
+      "plataforma": "hubspot",
+      "url": "https://academy.hubspot.com/academy/public/courses/inbound",
+      "url_exacta": true,
+      "temas": [
+        "marketing"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 3,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "hubspot-inbound-optimization",
+      "titulo": "Inbound Marketing Optimization",
+      "plataforma": "hubspot",
+      "url": "https://academy.hubspot.com/academy/public/courses/inbound-marketing-optimization",
+      "url_exacta": true,
+      "temas": [
+        "marketing",
+        "datos"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 5,
+      "nivel": "intermedio",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "hubspot-digital-advertising",
+      "titulo": "Digital Advertising",
+      "plataforma": "hubspot",
+      "url": "https://academy.hubspot.com/academy/public/courses/digital-advertising",
+      "url_exacta": true,
+      "temas": [
+        "marketing",
+        "publicidad"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 4,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "hubspot-revops",
+      "titulo": "Revenue Operations",
+      "plataforma": "hubspot",
+      "url": "https://academy.hubspot.com/academy/public/courses/revenue-operations",
+      "url_exacta": true,
+      "temas": [
+        "empresa",
+        "datos"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 7,
+      "nivel": "intermedio",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "hubspot-inbound-sales",
+      "titulo": "Inbound Sales",
+      "plataforma": "hubspot",
+      "url": "https://academy.hubspot.com/academy/public/courses/inbound-sales",
+      "url_exacta": true,
+      "temas": [
+        "empresa"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 3,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "kaggle-intro-programming",
+      "titulo": "Intro to Programming",
+      "plataforma": "kaggle",
+      "url": "https://www.kaggle.com/learn/intro-to-programming",
+      "url_exacta": true,
+      "temas": [
+        "programacion"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "La mayoría de cursos de Kaggle duran entre 3 y 8 horas."
+    },
+    {
+      "id": "kaggle-python",
+      "titulo": "Python",
+      "plataforma": "kaggle",
+      "url": "https://www.kaggle.com/learn/python",
+      "url_exacta": true,
+      "temas": [
+        "programacion",
+        "datos"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "kaggle-pandas",
+      "titulo": "Pandas",
+      "plataforma": "kaggle",
+      "url": "https://www.kaggle.com/learn/pandas",
+      "url_exacta": true,
+      "temas": [
+        "datos"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": "Curso de Python previo",
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "kaggle-data-visualization",
+      "titulo": "Data Visualization",
+      "plataforma": "kaggle",
+      "url": "https://www.kaggle.com/learn/data-visualization",
+      "url_exacta": true,
+      "temas": [
+        "datos"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "kaggle-intro-sql",
+      "titulo": "Intro to SQL",
+      "plataforma": "kaggle",
+      "url": "https://www.kaggle.com/learn/intro-to-sql",
+      "url_exacta": true,
+      "temas": [
+        "datos"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "kaggle-advanced-sql",
+      "titulo": "Advanced SQL",
+      "plataforma": "kaggle",
+      "url": "https://www.kaggle.com/learn/advanced-sql",
+      "url_exacta": true,
+      "temas": [
+        "datos"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "intermedio",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": "Intro to SQL",
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "kaggle-data-cleaning",
+      "titulo": "Data Cleaning",
+      "plataforma": "kaggle",
+      "url": "https://www.kaggle.com/learn/data-cleaning",
+      "url_exacta": true,
+      "temas": [
+        "datos"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "intermedio",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "kaggle-intro-ml",
+      "titulo": "Intro to Machine Learning",
+      "plataforma": "kaggle",
+      "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+      "url_exacta": true,
+      "temas": [
+        "datos",
+        "ia"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 3,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": "Python básico",
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "fcc-data-analysis-python",
+      "titulo": "Data Analysis with Python",
+      "plataforma": "freecodecamp",
+      "url": "https://www.freecodecamp.org/learn",
+      "url_exacta": false,
+      "temas": [
+        "datos",
+        "programacion"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "intermedio",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Certificación por proyectos; muchas horas (las fuentes no coinciden en cuántas)."
+    },
+    {
+      "id": "fcc-ml-python",
+      "titulo": "Machine Learning with Python",
+      "plataforma": "freecodecamp",
+      "url": "https://www.freecodecamp.org/learn",
+      "url_exacta": false,
+      "temas": [
+        "datos",
+        "ia"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "avanzado",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "ibm-agile-explorer",
+      "titulo": "Agile Explorer",
+      "plataforma": "ibm",
+      "url": "https://skillsbuild.org/",
+      "url_exacta": false,
+      "temas": [
+        "empresa",
+        "productividad"
+      ],
+      "idiomas": [
+        "en",
+        "es"
+      ],
+      "horas": 7,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Credencial en Credly."
+    },
+    {
+      "id": "ms-agents-foundry",
+      "titulo": "Get started developing agents in Microsoft Foundry",
+      "plataforma": "microsoft",
+      "url": "https://learn.microsoft.com/credentials/applied-skills/get-started-developing-agents-in-microsoft-foundry",
+      "url_exacta": true,
+      "temas": [
+        "ia"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Evaluación práctica en laboratorio."
+    },
+    {
+      "id": "ms-pl-7001",
+      "titulo": "Applied Skills PL-7001: Create and manage canvas apps (Power Apps)",
+      "plataforma": "microsoft",
+      "url": "https://learn.microsoft.com/credentials/applied-skills",
+      "url_exacta": false,
+      "temas": [
+        "productividad",
+        "datos"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "ms-pl-7002",
+      "titulo": "Applied Skills PL-7002: Automatizaciones low-code (Power Automate)",
+      "plataforma": "microsoft",
+      "url": "https://learn.microsoft.com/credentials/applied-skills",
+      "url_exacta": false,
+      "temas": [
+        "productividad"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": null
+    },
+    {
+      "id": "google-skillshop",
+      "titulo": "Cursos de Skillshop (Google Ads, Google Analytics...)",
+      "plataforma": "google",
+      "url": "https://skillshop.withgoogle.com/",
+      "url_exacta": false,
+      "temas": [
+        "marketing",
+        "publicidad",
+        "datos"
+      ],
+      "idiomas": [
+        "es",
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Entrada agrupada: desglosar por curso en la próxima actualización."
+    },
+    {
+      "id": "google-becas-fundae",
+      "titulo": "Certificados Profesionales de Google con beca Fundae/SEPE (Análisis de Datos, IA, Gestión de Proyectos...)",
+      "plataforma": "fundae",
+      "url": "https://experiencia.fundae.es/",
+      "url_exacta": false,
+      "temas": [
+        "datos",
+        "ia",
+        "empresa"
+      ],
+      "idiomas": [
+        "es"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis_con_solicitud",
+      "estado": "convocatoria",
+      "requisitos": "Residir en España y ser mayor de 18",
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Si te dan plaza, hay siete días para aceptarla."
+    },
+    {
+      "id": "santander-acceso-directo",
+      "titulo": "Cursos de acceso directo de Santander Open Academy",
+      "plataforma": "santander",
+      "url": "https://www.santanderopenacademy.com/",
+      "url_exacta": false,
+      "temas": [
+        "ia",
+        "datos",
+        "empresa",
+        "idiomas"
+      ],
+      "idiomas": [
+        "es",
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": "Mayor de 18",
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Entrada agrupada: desglosar por curso en la próxima actualización."
+    },
+    {
+      "id": "santander-coursera-2026",
+      "titulo": "Santander | Coursera: 100.000 plazas (80 cursos, 12 meses)",
+      "plataforma": "santander",
+      "url": "https://www.santander.com/es/sala-de-comunicacion/notas-de-prensa/2026/09/santander-y-coursera-ofrecen-100000-plazas-de-formacion-gratuita-en-ia-datos-o-liderazgo-ante-la-transformacion-del-mercado-laboral",
+      "url_exacta": true,
+      "temas": [
+        "ia",
+        "datos",
+        "empresa"
+      ],
+      "idiomas": [
+        "es",
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis_con_solicitud",
+      "estado": "convocatoria",
+      "requisitos": "Mayor de 18 y residente en uno de los 12 países. Evaluación de competencias previa; plazas asignadas por mérito",
+      "plazo_inscripcion": "2026-12-09",
+      "verificado_el": "2026-12-03",
+      "notas": "Cierra el 9 de diciembre de 2026 a las 23:59 (hora de Madrid). Certificado de Coursera por cada curso completado."
+    },
+    {
+      "id": "sae-granada",
+      "titulo": "Oferta del SAE con certificado de profesionalidad (Granada)",
+      "plataforma": "sae",
+      "url": "https://www.juntadeandalucia.es/servicioandaluzdeempleo",
+      "url_exacta": false,
+      "temas": [
+        "empresa",
+        "marketing",
+        "datos"
+      ],
+      "idiomas": [
+        "es"
+      ],
+      "horas": null,
+      "nivel": "variable",
+      "tipo_certificado": "oficial_es",
+      "coste_certificado": "gratis",
+      "estado": "convocatoria",
+      "requisitos": "Según situación laboral; muchos presenciales",
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Entrada agrupada; se rellena con la búsqueda semanal."
+    },
+    {
+      "id": "fundae-digitalizate",
+      "titulo": "Digitalízate (Experiencia Fundae)",
+      "plataforma": "fundae",
+      "url": "https://experiencia.fundae.es/",
+      "url_exacta": false,
+      "temas": [
+        "datos",
+        "ia",
+        "productividad"
+      ],
+      "idiomas": [
+        "es"
+      ],
+      "horas": null,
+      "nivel": "variable",
+      "tipo_certificado": "variable",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": "Sin requisitos de edad ni residencia",
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Comprobar en cada curso qué documento se obtiene."
+    },
+    {
+      "plataforma": "santander",
+      "url": "https://www.santanderopenacademy.com/",
+      "url_exacta": false,
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "convocatoria",
+      "requisitos": "Mayor de 18; no hace falta ser cliente",
+      "plazo_inscripcion": "2026-12-31",
+      "verificado_el": "2026-12-03",
+      "notas": null,
+      "id": "santander-python-intro",
+      "titulo": "Introducción a la programación con Python",
+      "temas": [
+        "programacion",
+        "datos"
+      ],
+      "idiomas": [
+        "es"
+      ]
+    },
+    {
+      "plataforma": "santander",
+      "url": "https://www.santanderopenacademy.com/",
+      "url_exacta": false,
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "convocatoria",
+      "requisitos": "Mayor de 18; no hace falta ser cliente",
+      "plazo_inscripcion": "2026-12-31",
+      "verificado_el": "2026-12-03",
+      "notas": null,
+      "id": "santander-business-english",
+      "titulo": "Business English: Listening and Communication skills",
+      "temas": [
+        "idiomas"
+      ],
+      "idiomas": [
+        "en"
+      ]
+    }
   ]
 }
