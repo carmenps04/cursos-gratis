@@ -5,7 +5,7 @@ import {
   estaCerrado, etiquetaCoste, etiquetaEstado, etiquetaNivel, etiquetaTema, fmtFecha,
   mapaPlataformas, nombrePlataforma, textoLeyenda, txt, SIN_DATO,
 } from '../datos'
-import { EtiquetaCert, EtiquetaPlazo, EtiquetaPrecio, Portada, horasTexto, idiomasTexto } from '../componentes'
+import { EtiquetaCert, EtiquetaPlazo, EtiquetaPrecio, Portada, Valoracion, horasTexto, idiomasTexto } from '../componentes'
 import { EditorProgreso } from './MisCursos'
 
 export default function Ficha({ id, cat, prog }: { id: string; cat: Catalogo; prog: ApiProgreso }) {
@@ -44,6 +44,7 @@ export default function Ficha({ id, cat, prog }: { id: string; cat: Catalogo; pr
     ['Notas', txt(curso.notas)],
     ['Verificado el', fmtFecha(curso.verificado_el)],
   ]
+  if (typeof curso.valoracion === 'number') filas.splice(1, 0, ['Valoración', <Valoracion curso={curso} />])
   if (plat?.condiciones) filas.push(['Condiciones de la plataforma', plat.condiciones])
 
   return (

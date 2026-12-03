@@ -1640,6 +1640,440 @@
       "plazo_inscripcion": "2026-12-31",
       "verificado_el": "2026-12-03",
       "notas": "Power Query, DAX y modelado de datos para crear dashboards. Certificado al terminar."
+    },
+    {
+      "id": "udemy-powerbi-maven",
+      "titulo": "Microsoft Power BI Desktop for Business Intelligence",
+      "resumen": "Power BI Desktop de principio a fin: preparar datos con Power Query, modelar, crear medidas con DAX y diseñar dashboards.",
+      "plataforma": "udemy",
+      "url": "https://www.udemy.com/course/microsoft-power-bi-up-running-with-power-bi-desktop/",
+      "url_exacta": true,
+      "temas": [
+        "powerbi",
+        "dashboards",
+        "herramientas_analisis",
+        "datos"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 17,
+      "nivel": "inicial",
+      "tipo_certificado": "finalizacion_plataforma",
+      "coste_certificado": "pago",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Curso de pago en Udemy; el precio cambia a menudo por las rebajas. Gratis solo con un cupón del 100 % vigente. Instructor: Maven Analytics.",
+      "precio": null,
+      "valoracion": 4.6,
+      "resenas": 199427
+    },
+    {
+      "id": "udemy-powerbi-javier-gomez",
+      "titulo": "Curso Power BI – Análisis de Datos y Business Intelligence",
+      "resumen": "Análisis de datos con Power BI en español, muy práctico: importar y transformar datos, modelarlos y crear dashboards profesionales desde las primeras clases.",
+      "plataforma": "udemy",
+      "url": "https://www.udemy.com/course/power-bi-analisis-datos-business-intelligence/",
+      "url_exacta": true,
+      "temas": [
+        "powerbi",
+        "dashboards",
+        "herramientas_analisis",
+        "datos"
+      ],
+      "idiomas": [
+        "es"
+      ],
+      "horas": 15.5,
+      "nivel": "inicial",
+      "tipo_certificado": "finalizacion_plataforma",
+      "coste_certificado": "pago",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Curso de pago en Udemy; el precio cambia a menudo por las rebajas. Gratis solo con un cupón del 100 % vigente. Instructor: Javier Gomez.",
+      "precio": null,
+      "valoracion": 4.7,
+      "resenas": 40080
+    },
+    {
+      "id": "udemy-tableau-az",
+      "titulo": "Tableau A-Z: Hands-On Tableau Training for Data Science",
+      "resumen": "Tableau paso a paso con ejercicios prácticos: conectar datos, crear visualizaciones, cálculos y dashboards para contar historias con datos.",
+      "plataforma": "udemy",
+      "url": "https://www.udemy.com/course/tableau10/",
+      "url_exacta": true,
+      "temas": [
+        "dashboards",
+        "herramientas_analisis",
+        "data_science"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 8.5,
+      "nivel": "inicial",
+      "tipo_certificado": "finalizacion_plataforma",
+      "coste_certificado": "pago",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Curso de pago en Udemy; el precio cambia a menudo por las rebajas. Gratis solo con un cupón del 100 % vigente. Instructor: Kirill Eremenko.",
+      "precio": null,
+      "valoracion": 4.7,
+      "resenas": 107580
+    },
+    {
+      "id": "udemy-excel-kyle-pew",
+      "titulo": "Microsoft Excel - Excel from Beginner to Advanced",
+      "resumen": "Excel de básico a avanzado: fórmulas y funciones, tablas dinámicas, gráficos, dashboards, macros y VBA.",
+      "plataforma": "udemy",
+      "url": "https://www.udemy.com/course/microsoft-excel-2013-from-beginner-to-advanced-and-beyond/",
+      "url_exacta": true,
+      "temas": [
+        "herramientas_analisis",
+        "dashboards",
+        "productividad"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 23,
+      "nivel": "inicial",
+      "tipo_certificado": "finalizacion_plataforma",
+      "coste_certificado": "pago",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Curso de pago en Udemy; el precio cambia a menudo por las rebajas. Gratis solo con un cupón del 100 % vigente. Instructor: Kyle Pew.",
+      "precio": null,
+      "valoracion": 4.7,
+      "resenas": 549150
+    },
+    {
+      "id": "udemy-sql-bootcamp",
+      "titulo": "The Complete SQL Bootcamp: Go from Zero to Hero",
+      "resumen": "SQL con PostgreSQL desde cero: consultas, filtros, agrupaciones, JOIN, subconsultas y creación de tablas, con ejercicios.",
+      "plataforma": "udemy",
+      "url": "https://www.udemy.com/course/the-complete-sql-bootcamp/",
+      "url_exacta": true,
+      "temas": [
+        "datos",
+        "herramientas_analisis"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 9,
+      "nivel": "inicial",
+      "tipo_certificado": "finalizacion_plataforma",
+      "coste_certificado": "pago",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Curso de pago en Udemy; el precio cambia a menudo por las rebajas. Gratis solo con un cupón del 100 % vigente. Instructor: Jose Portilla.",
+      "precio": null,
+      "valoracion": 4.6,
+      "resenas": 259927
+    },
+    {
+      "id": "udemy-git-github-bootcamp",
+      "titulo": "The Git & Github Bootcamp",
+      "resumen": "Git y GitHub a fondo: commits, ramas, merge, rebase, resolución de conflictos, colaboración en GitHub y flujos de trabajo en equipo.",
+      "plataforma": "udemy",
+      "url": "https://www.udemy.com/course/git-and-github-bootcamp/",
+      "url_exacta": true,
+      "temas": [
+        "github",
+        "programacion"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 17,
+      "nivel": "inicial",
+      "tipo_certificado": "finalizacion_plataforma",
+      "coste_certificado": "pago",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Curso de pago en Udemy; el precio cambia a menudo por las rebajas. Gratis solo con un cupón del 100 % vigente. Instructor: Colt Steele.",
+      "precio": null,
+      "valoracion": 4.7,
+      "resenas": 43182
+    },
+    {
+      "id": "udemy-git-github-es",
+      "titulo": "GIT+GitHub: Todo un sistema de control de versiones de cero",
+      "resumen": "Git y GitHub en español desde cero: versionar código, ramas, fusiones, repositorios remotos y trabajo en equipo de forma segura.",
+      "plataforma": "udemy",
+      "url": "https://www.udemy.com/course/git-github/",
+      "url_exacta": true,
+      "temas": [
+        "github",
+        "programacion"
+      ],
+      "idiomas": [
+        "es"
+      ],
+      "horas": 11.5,
+      "nivel": "inicial",
+      "tipo_certificado": "finalizacion_plataforma",
+      "coste_certificado": "pago",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Curso de pago en Udemy; el precio cambia a menudo por las rebajas. Gratis solo con un cupón del 100 % vigente. Instructor: Fernando Herrera.",
+      "precio": null,
+      "valoracion": 4.8,
+      "resenas": 18083
+    },
+    {
+      "id": "udemy-cyber-nathan-house",
+      "titulo": "The Complete Cyber Security Course: Hackers Exposed!",
+      "resumen": "Ciberseguridad y privacidad personal: amenazas y vulnerabilidades, cifrado, seguridad del sistema operativo y cómo protegerte de hackers y rastreo.",
+      "plataforma": "udemy",
+      "url": "https://www.udemy.com/course/the-complete-internet-security-privacy-course-volume-1/",
+      "url_exacta": true,
+      "temas": [
+        "ciberseguridad"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 12,
+      "nivel": "inicial",
+      "tipo_certificado": "finalizacion_plataforma",
+      "coste_certificado": "pago",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Curso de pago en Udemy; el precio cambia a menudo por las rebajas. Gratis solo con un cupón del 100 % vigente. Instructor: Nathan House.",
+      "precio": null,
+      "valoracion": 4.6,
+      "resenas": 58882
+    },
+    {
+      "id": "udemy-ethical-hacking-zaid",
+      "titulo": "Learn Ethical Hacking From Scratch",
+      "resumen": "Hacking ético práctico desde cero: laboratorio propio, ataques a redes y sistemas, aplicaciones web y cómo defenderse de ellos.",
+      "plataforma": "udemy",
+      "url": "https://www.udemy.com/course/learn-ethical-hacking-from-scratch/",
+      "url_exacta": true,
+      "temas": [
+        "ciberseguridad"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 15,
+      "nivel": "inicial",
+      "tipo_certificado": "finalizacion_plataforma",
+      "coste_certificado": "pago",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Curso de pago en Udemy; el precio cambia a menudo por las rebajas. Gratis solo con un cupón del 100 % vigente. Instructor: Zaid Sabih.",
+      "precio": null,
+      "valoracion": 4.6,
+      "resenas": 138078
+    },
+    {
+      "id": "udemy-hacking-etico-es",
+      "titulo": "Curso completo de Hacking Ético y Ciberseguridad",
+      "resumen": "Hacking ético y ciberseguridad en español, de forma práctica: reconocimiento, análisis de vulnerabilidades, explotación y post-explotación.",
+      "plataforma": "udemy",
+      "url": "https://www.udemy.com/course/curso-completo-de-hacking-etico-y-ciberseguridad/",
+      "url_exacta": true,
+      "temas": [
+        "ciberseguridad"
+      ],
+      "idiomas": [
+        "es"
+      ],
+      "horas": 21,
+      "nivel": "inicial",
+      "tipo_certificado": "finalizacion_plataforma",
+      "coste_certificado": "pago",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Curso de pago en Udemy; el precio cambia a menudo por las rebajas. Gratis solo con un cupón del 100 % vigente. Instructor: Santiago Hernández.",
+      "precio": null,
+      "valoracion": 4.7,
+      "resenas": 13779
+    },
+    {
+      "id": "udemy-ciberseguridad-defensiva-es",
+      "titulo": "Curso Completo de Ciberseguridad Defensiva",
+      "resumen": "Ciberseguridad defensiva en español: proteger infraestructuras reales, detectar y responder a ataques y fortalecer sistemas y redes.",
+      "plataforma": "udemy",
+      "url": "https://www.udemy.com/course/curso-completo-de-ciberseguridad-defensiva/",
+      "url_exacta": true,
+      "temas": [
+        "ciberseguridad"
+      ],
+      "idiomas": [
+        "es"
+      ],
+      "horas": 31,
+      "nivel": null,
+      "tipo_certificado": "finalizacion_plataforma",
+      "coste_certificado": "pago",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Curso de pago en Udemy; el precio cambia a menudo por las rebajas. Gratis solo con un cupón del 100 % vigente. Instructor: Santiago Hernández.",
+      "precio": null,
+      "valoracion": 4.7,
+      "resenas": 3718
+    },
+    {
+      "id": "udemy-python-data-science-es",
+      "titulo": "Python para Data Science & Machine Learning en 18 Días",
+      "resumen": "Data science con Python en español: NumPy, pandas, Matplotlib, Seaborn, scikit-learn y TensorFlow, con proyectos diarios.",
+      "plataforma": "udemy",
+      "url": "https://www.udemy.com/course/python-para-data-science/",
+      "url_exacta": true,
+      "temas": [
+        "data_science",
+        "datos",
+        "programacion"
+      ],
+      "idiomas": [
+        "es"
+      ],
+      "horas": 24.5,
+      "nivel": null,
+      "tipo_certificado": "finalizacion_plataforma",
+      "coste_certificado": "pago",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Curso de pago en Udemy; el precio cambia a menudo por las rebajas. Gratis solo con un cupón del 100 % vigente. Instructor: Federico Garay.",
+      "precio": null,
+      "valoracion": 4.7,
+      "resenas": 4878
+    },
+    {
+      "id": "udemy-ml-data-science-es",
+      "titulo": "Machine Learning y Data Science: Curso Completo con Python",
+      "resumen": "Machine learning y data science con Python en español: preparación de datos, algoritmos de aprendizaje supervisado y no supervisado y evaluación de modelos.",
+      "plataforma": "udemy",
+      "url": "https://www.udemy.com/course/machine-learning-desde-cero/",
+      "url_exacta": true,
+      "temas": [
+        "data_science",
+        "ia",
+        "datos"
+      ],
+      "idiomas": [
+        "es"
+      ],
+      "horas": 31,
+      "nivel": null,
+      "tipo_certificado": "finalizacion_plataforma",
+      "coste_certificado": "pago",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Curso de pago en Udemy; el precio cambia a menudo por las rebajas. Gratis solo con un cupón del 100 % vigente. Instructor: Santiago Hernández.",
+      "precio": null,
+      "valoracion": 4.6,
+      "resenas": 4579
+    },
+    {
+      "id": "udemy-100-days-python",
+      "titulo": "100 Days of Code™: The Complete Python Pro Bootcamp",
+      "resumen": "Python en 100 días con un proyecto diario: fundamentos, programación orientada a objetos, automatización, web, análisis de datos y más.",
+      "plataforma": "udemy",
+      "url": "https://www.udemy.com/course/100-days-of-code/",
+      "url_exacta": true,
+      "temas": [
+        "programacion"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 52,
+      "nivel": "inicial",
+      "tipo_certificado": "finalizacion_plataforma",
+      "coste_certificado": "pago",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Curso de pago en Udemy; el precio cambia a menudo por las rebajas. Gratis solo con un cupón del 100 % vigente. Instructor: Dr. Angela Yu.",
+      "precio": null,
+      "valoracion": 4.7,
+      "resenas": 441142
+    },
+    {
+      "id": "udemy-ia-generativa-es",
+      "titulo": "Curso Completo de IA Generativa: ChatGPT, Midjourney y más!",
+      "resumen": "IA generativa en español: cómo funcionan los LLM, ChatGPT y GPTs, ingeniería de prompts y generación de imágenes con Midjourney y Stable Diffusion.",
+      "plataforma": "udemy",
+      "url": "https://www.udemy.com/course/inteligencia-artificial-generativa-llms-chatgpt-dall-e-3/",
+      "url_exacta": true,
+      "temas": [
+        "ia"
+      ],
+      "idiomas": [
+        "es"
+      ],
+      "horas": 22,
+      "nivel": null,
+      "tipo_certificado": "finalizacion_plataforma",
+      "coste_certificado": "pago",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Curso de pago en Udemy; el precio cambia a menudo por las rebajas. Gratis solo con un cupón del 100 % vigente. Instructor: Santiago Hernández.",
+      "precio": null,
+      "valoracion": 4.7,
+      "resenas": 12010
+    },
+    {
+      "id": "udemy-marketing-digital-es",
+      "titulo": "Curso Completo de Marketing Digital + IA Redes Sociales",
+      "resumen": "Marketing digital en español: redes sociales, Facebook, SEO, YouTube, email marketing y uso de IA para crecer un negocio.",
+      "plataforma": "udemy",
+      "url": "https://www.udemy.com/course/curso-de-marketing-digital/",
+      "url_exacta": true,
+      "temas": [
+        "marketing",
+        "publicidad"
+      ],
+      "idiomas": [
+        "es"
+      ],
+      "horas": 33,
+      "nivel": "inicial",
+      "tipo_certificado": "finalizacion_plataforma",
+      "coste_certificado": "pago",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-03",
+      "notas": "Curso de pago en Udemy; el precio cambia a menudo por las rebajas. Gratis solo con un cupón del 100 % vigente. Instructor: Diego Davila.",
+      "precio": null,
+      "valoracion": 4.6,
+      "resenas": 15872
     }
   ]
 }

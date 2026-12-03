@@ -20,6 +20,8 @@ export interface Curso {
   verificado_el?: string | null
   notas?: string | null
   precio?: string | number | null
+  valoracion?: number | null
+  resenas?: number | null
   [otro: string]: unknown
 }
 

@@ -19,7 +19,7 @@ export function EtiquetaCert({ cat, tipo }: { cat: Catalogo; tipo?: string | nul
 export function EtiquetaPrecio({ curso }: { curso: Curso }) {
   if (curso.coste_certificado !== 'oferta_pago' && curso.coste_certificado !== 'pago') return null
   const precio = curso.precio
-  const texto = precio === null || precio === undefined || precio === '' ? SIN_DATO : typeof precio === 'number' ? `${precio} €` : precio
+  const texto = precio === null || precio === undefined || precio === '' ? (curso.coste_certificado === 'pago' ? 'precio variable' : SIN_DATO) : typeof precio === 'number' ? `${precio} €` : precio
   return <span className="precio">💶 {etiquetaCoste(curso.coste_certificado)} · {texto}</span>
 }
 
@@ -32,6 +32,16 @@ export function EtiquetaPlazo({ curso }: { curso: Curso }) {
     <span className={`plazo ${urgente ? 'urgente' : ''}`}>
       {urgente ? '⚠️ ' : ''}Cierra {fmtFecha(curso.plazo_inscripcion)}
       {' '}({dias === 0 ? 'hoy' : dias === 1 ? 'mañana' : `${dias} días`})
+    </span>
+  )
+}
+
+export function Valoracion({ curso }: { curso: Curso }) {
+  if (typeof curso.valoracion !== 'number') return null
+  return (
+    <span className="valoracion" title="Valoración de los alumnos en la plataforma">
+      <span aria-hidden>★</span> {curso.valoracion.toLocaleString('es-ES', { minimumFractionDigits: 1 })}
+      {typeof curso.resenas === 'number' && <small> ({curso.resenas.toLocaleString('es-ES')} valoraciones)</small>}
     </span>
   )
 }
@@ -77,13 +87,14 @@ export function TarjetaCurso({
             <span className="autor-nombre">{nombre}</span>
             {curso.verificado_el && <IcoVerificado className="ico-verificado" />}
           </div>
+          <Valoracion curso={curso} />
           <div className="meta">
             <span><IcoReloj size={14} /> {horasTexto(curso.horas)}</span>
             <span><IcoMundo size={14} /> {idiomasTexto(curso)}</span>
           </div>
           <div className="etiquetas">
             <EtiquetaCert cat={cat} tipo={curso.tipo_certificado} />
-            {curso.coste_certificado && curso.coste_certificado !== 'gratis' && curso.coste_certificado !== 'oferta_pago' && (
+            {curso.coste_certificado && curso.coste_certificado !== 'gratis' && curso.coste_certificado !== 'oferta_pago' && curso.coste_certificado !== 'pago' && (
               <span className="coste">{etiquetaCoste(curso.coste_certificado)}</span>
             )}
             <EtiquetaPrecio curso={curso} />

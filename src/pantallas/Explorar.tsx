@@ -28,6 +28,9 @@ const INICIAL: Filtros = {
 
 type Pestana = 'todos' | 'guardados' | 'plazo'
 
+// Los cursos de pago (oferta_pago y pago) nunca se mezclan con lo gratuito
+const esDePago = (c: Curso) => c.coste_certificado === 'oferta_pago' || c.coste_certificado === 'pago'
+
 const unicos = (xs: (string | null | undefined)[]) =>
   [...new Set(xs.filter((x): x is string => !!x))].sort((a, b) => a.localeCompare(b, 'es'))
 
@@ -47,7 +50,7 @@ export default function Explorar({ cat, prog, texto }: { cat: Catalogo; prog: Ap
     plataformas: unicos(base.map((c) => c.plataforma)),
     tipos: unicos([...Object.keys(cat.leyenda?.tipo_certificado ?? {}), ...base.map((c) => c.tipo_certificado)]),
     // oferta_pago tiene su propio filtro y nunca se mezcla con lo gratuito
-    costes: unicos([...Object.keys(cat.leyenda?.coste_certificado ?? {}), ...base.map((c) => c.coste_certificado)]).filter((c) => c !== 'oferta_pago'),
+    costes: unicos([...Object.keys(cat.leyenda?.coste_certificado ?? {}), ...base.map((c) => c.coste_certificado)]).filter((c) => c !== 'oferta_pago' && c !== 'pago'),
     idiomas: unicos(base.flatMap((c) => c.idiomas ?? [])),
     niveles: unicos(base.map((c) => c.nivel)),
     estados: unicos([...Object.keys(cat.leyenda?.estado ?? {}), ...base.map((c) => c.estado)]),
@@ -72,15 +75,15 @@ export default function Explorar({ cat, prog, texto }: { cat: Catalogo; prog: Ap
   }
 
   const gratuitos = base
-    .filter((c) => c.coste_certificado !== 'oferta_pago')
+    .filter((c) => !esDePago(c))
     .filter((c) => f.costes.includes(c.coste_certificado ?? ''))
     .filter(pasaComunes)
     .sort(ordenarCursos)
 
   const ofertas = f.verOfertas
-    ? base.filter((c) => c.coste_certificado === 'oferta_pago').filter(pasaComunes).sort(ordenarCursos)
+    ? base.filter(esDePago).filter(pasaComunes).sort((a, b) => (b.valoracion ?? 0) - (a.valoracion ?? 0) || (b.resenas ?? 0) - (a.resenas ?? 0))
     : []
-  const nOfertas = base.filter((c) => c.coste_certificado === 'oferta_pago').length
+  const nOfertas = base.filter(esDePago).length
   const nCerrados = base.filter(estaCerrado).length
 
   // Datos de las tarjetas de resumen
@@ -176,7 +179,7 @@ export default function Explorar({ cat, prog, texto }: { cat: Catalogo; prog: Ap
               </label>
               <label className="chip-check oferta">
                 <input type="checkbox" checked={f.verOfertas} onChange={(e) => set('verOfertas', e.target.checked)} />
-                Ver ofertas de pago aparte ({nOfertas})
+                Ver cursos de pago aparte ({nOfertas})
               </label>
             </div>
             {activos > 0 && <button className="btn-secundario" onClick={() => setF(INICIAL)}>Restablecer filtros</button>}
@@ -195,10 +198,10 @@ export default function Explorar({ cat, prog, texto }: { cat: Catalogo; prog: Ap
 
         {f.verOfertas && (
           <section className="bloque-ofertas">
-            <h2>Ofertas de pago</h2>
-            <p className="ayuda">No son gratuitas. Se muestran separadas para no mezclarlas con lo gratis.</p>
+            <h2>Cursos de pago</h2>
+            <p className="ayuda">No son gratuitos: el certificado de Udemy solo se obtiene pagando el curso o con un cupón del 100 %. Solo se incluyen cursos muy bien valorados. Ordenados por valoración.</p>
             {ofertas.length === 0 ? (
-              <p className="vacio">Ahora mismo no hay ofertas de pago en el catálogo.</p>
+              <p className="vacio">No hay cursos de pago con estos filtros.</p>
             ) : (
               <div className="lista">
                 {ofertas.map((c) => <TarjetaCurso key={c.id} curso={c} cat={cat} plataformas={plataformas} prog={prog} />)}
