@@ -104,10 +104,10 @@ const NIVELES: Record<string, string> = { inicial: 'Inicial', intermedio: 'Inter
 export const etiquetaNivel = (n?: string | null) => (n ? NIVELES[n] ?? n : SIN_DATO)
 
 const TIPOS_CERT: Record<string, string> = {
-  oficial_es: 'Oficial (España)',
-  empresa_universidad: 'Empresa / universidad',
-  finalizacion_plataforma: 'De finalización',
-  variable: 'Certificado variable',
+  oficial_es: 'Título oficial del Estado (SEPE/SAE)',
+  empresa_universidad: 'Certificado de empresa o universidad',
+  finalizacion_plataforma: 'Certificado de finalización (Udemy)',
+  variable: 'Depende del curso',
 }
 export const etiquetaTipoCert = (t?: string | null) => (t ? TIPOS_CERT[t] ?? t : 'Certificado: sin dato')
 
