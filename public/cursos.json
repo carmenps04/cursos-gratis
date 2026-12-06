@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-06",
   "leyenda": {
     "tipo_certificado": {
       "oficial_es": "Certificado oficial del sistema español (certificado de profesionalidad o de competencia: SEPE, SAE)",
@@ -200,6 +200,16 @@
       "condiciones": "Cuenta gratuita. Los cursos gratuitos de Great Learning Academy dan certificado de finalización al terminarlos. Los programas con universidades son de pago: excluidos.",
       "incluir": true,
       "verificado_el": "2026-12-03"
+    },
+    {
+      "id": "semrush",
+      "nombre": "Semrush Academy",
+      "url": "https://www.semrush.com/academy/",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "condiciones": "Cursos y certificados gratuitos de marketing digital (SEO, contenidos, redes sociales); no hace falta suscripción de Semrush. Examen en una sola sesión, máximo tres intentos (después, un mes de espera). Cada certificado vale un año. Semrush Academy se muda a una plataforma nueva el 16 de diciembre de 2026: hay que terminar los cursos y descargar los certificados antes del 15 de diciembre.",
+      "incluir": true,
+      "verificado_el": "2026-12-06"
     }
   ],
   "pendientes_de_verificar": [
@@ -226,14 +236,6 @@
     {
       "nombre": "DataCamp",
       "duda": "Hace semanas de acceso gratuito puntuales con certificación; vigilar fechas."
-    },
-    {
-      "nombre": "Great Learning Academy",
-      "duda": "Sin comprobar."
-    },
-    {
-      "nombre": "Semrush Academy",
-      "duda": "Sin comprobar."
     },
     {
       "nombre": "Fortinet Training Institute (NSE 1 / Certified Fundamentals)",
@@ -2134,6 +2136,125 @@
       "plazo_inscripcion": null,
       "verificado_el": "2026-12-03",
       "notas": "Certificado de finalización gratuito de Great Learning. Valoración media de los alumnos: 4,45 sobre 5."
+    },
+    {
+      "id": "anthropic-creative-work",
+      "titulo": "AI Fluency for Creative Work",
+      "resumen": "Cómo decidir si usar la IA en el trabajo creativo, dónde y de qué manera, con el marco de las 4D (delegar, describir, discernir y diligencia) y dos enfoques: valor creativo y producción.",
+      "plataforma": "anthropic",
+      "url": "https://anthropic.skilljar.com/ai-fluency-for-creative-work",
+      "url_exacta": true,
+      "temas": [
+        "ia",
+        "marketing"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": "Se recomienda hacer antes AI Fluency: Framework & Foundations",
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-06",
+      "notas": "El temario termina con un cuestionario y el apartado «Conclusion and certificate»."
+    },
+    {
+      "id": "fcc-python",
+      "titulo": "Python Certification",
+      "resumen": "Certificación de Python de freeCodeCamp: funciones, bucles, diccionarios, conjuntos, clases, estructuras de datos y algoritmos, con talleres, laboratorios y proyectos.",
+      "plataforma": "freecodecamp",
+      "url": "https://www.freecodecamp.org/learn/python-v9/",
+      "url_exacta": true,
+      "temas": [
+        "programacion",
+        "datos"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": null,
+      "nivel": null,
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": "Cinco proyectos y un examen de 50 preguntas en ordenador (no en móvil); un intento por semana",
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-06",
+      "notas": "Certificación verificada gratuita. El examen solo está en inglés."
+    },
+    {
+      "id": "semrush-seo-crash-course",
+      "titulo": "Semrush SEO Crash Course with Brian Dean",
+      "resumen": "Curso exprés de SEO para principiantes: un plan probado para conseguir más tráfico desde Google.",
+      "plataforma": "semrush",
+      "url": "https://www.semrush.com/academy/courses/semrush-seo-crash-course-with-brian-dean/",
+      "url_exacta": true,
+      "temas": [
+        "marketing"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 0.8,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-06",
+      "notas": "Siete vídeos (unos 50 minutos). Certificado gratuito de Semrush Academy, válido un año. Descargarlo antes del 15 de diciembre de 2026 por el cambio de plataforma."
+    },
+    {
+      "id": "semrush-social-media",
+      "titulo": "Social Media Marketing Crash Course",
+      "resumen": "Curso exprés de marketing en redes sociales de Semrush Academy, con certificado al aprobar el examen.",
+      "plataforma": "semrush",
+      "url": "https://www.semrush.com/academy/certification",
+      "url_exacta": false,
+      "temas": [
+        "marketing",
+        "publicidad"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 1,
+      "nivel": null,
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-06",
+      "notas": "Siete lecciones (1 hora). Certificado gratuito válido un año. Descargarlo antes del 15 de diciembre de 2026 por el cambio de plataforma."
+    },
+    {
+      "id": "semrush-content-marketing",
+      "titulo": "Content Marketing Principles for Business",
+      "resumen": "Principios de marketing de contenidos aplicados a la empresa, con certificado de Semrush Academy al aprobar el examen.",
+      "plataforma": "semrush",
+      "url": "https://www.semrush.com/academy/certification",
+      "url_exacta": false,
+      "temas": [
+        "marketing",
+        "empresa"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 1,
+      "nivel": null,
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-06",
+      "notas": "Seis lecciones (1 hora). Certificado gratuito válido un año. Descargarlo antes del 15 de diciembre de 2026 por el cambio de plataforma."
     }
   ]
 }
