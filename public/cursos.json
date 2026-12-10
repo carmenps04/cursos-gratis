@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-10",
   "leyenda": {
     "tipo_certificado": {
       "oficial_es": "Certificado oficial del sistema español (certificado de profesionalidad o de competencia: SEPE, SAE)",
@@ -30,13 +30,13 @@
   "plataformas": [
     {
       "id": "anthropic",
-      "nombre": "Anthropic Academy",
-      "url": "https://anthropic.skilljar.com/",
+      "nombre": "Claude Academy (antes Anthropic Academy)",
+      "url": "https://academy.claude.com/",
       "tipo_certificado": "empresa_universidad",
       "coste_certificado": "gratis",
-      "condiciones": "Registro con correo. Cursos a tu ritmo; certificado tras la evaluación final.",
+      "condiciones": "Cursos a tu ritmo con insignia de finalización (completion badge) tras el cuestionario final. La web antigua, anthropic.skilljar.com, cierra a principios de diciembre de 2026: los cursos están ahora en academy.claude.com. Algunos cursos piden plan de pago de Claude o clave de API para las prácticas. Los exámenes de certificación supervisados de Anthropic son de pago y solo para la Claude Partner Network: no se incluyen.",
       "incluir": true,
-      "verificado_el": "2026-12-03"
+      "verificado_el": "2026-12-10"
     },
     {
       "id": "santander",
@@ -210,16 +210,22 @@
       "condiciones": "Cursos y certificados gratuitos de marketing digital (SEO, contenidos, redes sociales); no hace falta suscripción de Semrush. Examen en una sola sesión, máximo tres intentos (después, un mes de espera). Cada certificado vale un año. Semrush Academy se muda a una plataforma nueva el 16 de diciembre de 2026: hay que terminar los cursos y descargar los certificados antes del 15 de diciembre.",
       "incluir": true,
       "verificado_el": "2026-12-06"
+    },
+    {
+      "id": "elementsofai",
+      "nombre": "Elements of AI (Universidad de Helsinki y MinnaLearn)",
+      "url": "https://www.elementsofai.com/es/",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "condiciones": "Curso «Introducción a la IA» gratuito, también en español, con certificado digital gratuito. El certificado de la segunda parte, Building AI (en inglés), cuesta 50 € y no se incluye.",
+      "incluir": true,
+      "verificado_el": "2026-12-10"
     }
   ],
   "pendientes_de_verificar": [
     {
       "nombre": "MiríadaX",
       "duda": "Una fuente antigua indica que el certificado de superación cuesta unos 40 euros; comprobar si sigue así."
-    },
-    {
-      "nombre": "Elements of AI (Universidad de Helsinki)",
-      "duda": "Fuentes contradictorias: unas dicen certificado gratuito y otras de pago (unos 50 euros)."
     },
     {
       "nombre": "UNED Abierta",
@@ -282,7 +288,7 @@
       "titulo": "AI Fluency: Framework & Foundations",
       "resumen": "Marco para trabajar con IA de forma eficaz, ética y segura: cuándo delegar en la IA, cómo describir bien las tareas, cómo evaluar sus respuestas y cómo usarla con responsabilidad.",
       "plataforma": "anthropic",
-      "url": "https://anthropic.skilljar.com/ai-fluency-framework-foundations",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
       "url_exacta": true,
       "temas": [
         "ia"
@@ -290,37 +296,37 @@
       "idiomas": [
         "en"
       ],
-      "horas": null,
+      "horas": 4,
       "nivel": "inicial",
       "tipo_certificado": "empresa_universidad",
       "coste_certificado": "gratis",
       "estado": "disponible",
       "requisitos": null,
       "plazo_inscripcion": null,
-      "verificado_el": "2026-12-03",
-      "notas": "Certificado tras la evaluación final."
+      "verificado_el": "2026-12-10",
+      "notas": "Insignia de finalización tras el cuestionario final."
     },
     {
       "id": "anthropic-claude-101",
       "titulo": "Claude 101",
       "resumen": "Introducción práctica a Claude: qué puede hacer, cómo escribirle buenas instrucciones y cómo usarlo en tareas del día a día y del trabajo.",
       "plataforma": "anthropic",
-      "url": "https://anthropic.skilljar.com/",
-      "url_exacta": false,
+      "url": "https://academy.claude.com/courses/claude-101",
+      "url_exacta": true,
       "temas": [
         "ia"
       ],
       "idiomas": [
         "en"
       ],
-      "horas": null,
+      "horas": 2.5,
       "nivel": "inicial",
       "tipo_certificado": "empresa_universidad",
       "coste_certificado": "gratis",
       "estado": "disponible",
-      "requisitos": null,
+      "requisitos": "Cuenta de Claude (vale el plan gratuito); las lecciones de Cowork y Research requieren plan de pago",
       "plazo_inscripcion": null,
-      "verificado_el": "2026-12-03",
+      "verificado_el": "2026-12-10",
       "notas": null
     },
     {
@@ -328,8 +334,8 @@
       "titulo": "Claude Code 101",
       "resumen": "Primeros pasos con Claude Code, el asistente de programación de Anthropic que trabaja en la terminal: instalación, flujo de trabajo y buenas prácticas.",
       "plataforma": "anthropic",
-      "url": "https://anthropic.skilljar.com/",
-      "url_exacta": false,
+      "url": "https://academy.claude.com/courses/claude-code-101",
+      "url_exacta": true,
       "temas": [
         "ia",
         "programacion"
@@ -337,14 +343,14 @@
       "idiomas": [
         "en"
       ],
-      "horas": null,
+      "horas": 1.5,
       "nivel": "inicial",
       "tipo_certificado": "empresa_universidad",
       "coste_certificado": "gratis",
       "estado": "disponible",
-      "requisitos": null,
+      "requisitos": "Manejo básico de un editor de código y de la línea de comandos; plan de pago de Claude (Pro, Max, Ultra, Team o Enterprise) o clave de API para las prácticas",
       "plazo_inscripcion": null,
-      "verificado_el": "2026-12-03",
+      "verificado_el": "2026-12-10",
       "notas": null
     },
     {
@@ -352,8 +358,8 @@
       "titulo": "Claude Code in Action",
       "resumen": "Uso avanzado de Claude Code en proyectos reales: contexto del proyecto, herramientas, automatizaciones e integración en el flujo de desarrollo.",
       "plataforma": "anthropic",
-      "url": "https://anthropic.skilljar.com/",
-      "url_exacta": false,
+      "url": "https://academy.claude.com/courses/claude-code-in-action",
+      "url_exacta": true,
       "temas": [
         "ia",
         "programacion"
@@ -361,14 +367,14 @@
       "idiomas": [
         "en"
       ],
-      "horas": null,
+      "horas": 1,
       "nivel": "intermedio",
       "tipo_certificado": "empresa_universidad",
       "coste_certificado": "gratis",
       "estado": "disponible",
-      "requisitos": null,
+      "requisitos": "Haber usado ya Claude Code; nociones de Git y de línea de comandos",
       "plazo_inscripcion": null,
-      "verificado_el": "2026-12-03",
+      "verificado_el": "2026-12-10",
       "notas": null
     },
     {
@@ -376,7 +382,7 @@
       "titulo": "Introduction to Claude Cowork",
       "resumen": "Introducción a Claude Cowork para delegar tareas de oficina y conocimiento (documentos, archivos, investigación) en Claude dentro del escritorio.",
       "plataforma": "anthropic",
-      "url": "https://anthropic.skilljar.com/",
+      "url": "https://academy.claude.com/",
       "url_exacta": false,
       "temas": [
         "ia",
@@ -400,8 +406,8 @@
       "titulo": "Building with the Claude API",
       "resumen": "Cómo crear aplicaciones con la API de Claude: peticiones, ingeniería de prompts, uso de herramientas, RAG y evaluación de resultados.",
       "plataforma": "anthropic",
-      "url": "https://anthropic.skilljar.com/",
-      "url_exacta": false,
+      "url": "https://academy.claude.com/courses/building-with-the-claude-api",
+      "url_exacta": true,
       "temas": [
         "ia",
         "programacion"
@@ -409,14 +415,14 @@
       "idiomas": [
         "en"
       ],
-      "horas": null,
+      "horas": 9,
       "nivel": "intermedio",
       "tipo_certificado": "empresa_universidad",
       "coste_certificado": "gratis",
       "estado": "disponible",
-      "requisitos": "Conocimientos de programación",
+      "requisitos": "Python, nociones de JSON y clave de API de Anthropic",
       "plazo_inscripcion": null,
-      "verificado_el": "2026-12-03",
+      "verificado_el": "2026-12-10",
       "notas": null
     },
     {
@@ -424,8 +430,8 @@
       "titulo": "Introduction to Model Context Protocol",
       "resumen": "Qué es el Model Context Protocol (MCP) y cómo crear servidores y clientes que conectan Claude con herramientas y datos externos.",
       "plataforma": "anthropic",
-      "url": "https://anthropic.skilljar.com/",
-      "url_exacta": false,
+      "url": "https://academy.claude.com/courses/introduction-to-model-context-protocol",
+      "url_exacta": true,
       "temas": [
         "ia",
         "programacion"
@@ -448,8 +454,8 @@
       "titulo": "AI Fluency for educators",
       "resumen": "Versión del marco AI Fluency pensada para docentes: cómo usar la IA en la preparación de clases y en la práctica educativa con criterio.",
       "plataforma": "anthropic",
-      "url": "https://anthropic.skilljar.com/",
-      "url_exacta": false,
+      "url": "https://academy.claude.com/courses/ai-fluency-for-educators",
+      "url_exacta": true,
       "temas": [
         "ia",
         "docencia"
@@ -457,14 +463,14 @@
       "idiomas": [
         "en"
       ],
-      "horas": null,
+      "horas": 1.5,
       "nivel": "inicial",
       "tipo_certificado": "empresa_universidad",
       "coste_certificado": "gratis",
       "estado": "disponible",
       "requisitos": null,
       "plazo_inscripcion": null,
-      "verificado_el": "2026-12-03",
+      "verificado_el": "2026-12-10",
       "notas": null
     },
     {
@@ -472,8 +478,8 @@
       "titulo": "Teaching AI Fluency",
       "resumen": "Cómo enseñar AI Fluency a otras personas: materiales y enfoques para llevar el marco al aula o a la formación.",
       "plataforma": "anthropic",
-      "url": "https://anthropic.skilljar.com/",
-      "url_exacta": false,
+      "url": "https://academy.claude.com/courses/teaching-ai-fluency",
+      "url_exacta": true,
       "temas": [
         "ia",
         "docencia"
@@ -481,14 +487,14 @@
       "idiomas": [
         "en"
       ],
-      "horas": null,
+      "horas": 4.5,
       "nivel": "inicial",
       "tipo_certificado": "empresa_universidad",
       "coste_certificado": "gratis",
       "estado": "disponible",
       "requisitos": null,
       "plazo_inscripcion": null,
-      "verificado_el": "2026-12-03",
+      "verificado_el": "2026-12-10",
       "notas": null
     },
     {
@@ -496,22 +502,22 @@
       "titulo": "AI Fluency for students",
       "resumen": "AI Fluency aplicado al estudio: usar la IA para aprender, investigar y hacer trabajos de forma honesta y eficaz.",
       "plataforma": "anthropic",
-      "url": "https://anthropic.skilljar.com/",
-      "url_exacta": false,
+      "url": "https://academy.claude.com/courses/ai-fluency-for-students",
+      "url_exacta": true,
       "temas": [
         "ia"
       ],
       "idiomas": [
         "en"
       ],
-      "horas": null,
+      "horas": 3,
       "nivel": "inicial",
       "tipo_certificado": "empresa_universidad",
       "coste_certificado": "gratis",
       "estado": "disponible",
       "requisitos": null,
       "plazo_inscripcion": null,
-      "verificado_el": "2026-12-03",
+      "verificado_el": "2026-12-10",
       "notas": null
     },
     {
@@ -519,22 +525,22 @@
       "titulo": "AI Capabilities and Limitations",
       "resumen": "Qué hacen bien los modelos de IA y en qué fallan: capacidades, límites y cómo tenerlos en cuenta al usarlos.",
       "plataforma": "anthropic",
-      "url": "https://anthropic.skilljar.com/",
-      "url_exacta": false,
+      "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations",
+      "url_exacta": true,
       "temas": [
         "ia"
       ],
       "idiomas": [
         "en"
       ],
-      "horas": null,
+      "horas": 3.5,
       "nivel": "inicial",
       "tipo_certificado": "empresa_universidad",
       "coste_certificado": "gratis",
       "estado": "disponible",
       "requisitos": null,
       "plazo_inscripcion": null,
-      "verificado_el": "2026-12-03",
+      "verificado_el": "2026-12-10",
       "notas": null
     },
     {
@@ -542,8 +548,8 @@
       "titulo": "AI Fluency for Small Businesses",
       "resumen": "AI Fluency para pequeñas empresas: identificar tareas del negocio en las que la IA ahorra tiempo y aplicarla con seguridad.",
       "plataforma": "anthropic",
-      "url": "https://anthropic.skilljar.com/",
-      "url_exacta": false,
+      "url": "https://academy.claude.com/courses/ai-fluency-for-small-businesses",
+      "url_exacta": true,
       "temas": [
         "ia",
         "empresa"
@@ -551,14 +557,14 @@
       "idiomas": [
         "en"
       ],
-      "horas": null,
+      "horas": 3.5,
       "nivel": "inicial",
       "tipo_certificado": "empresa_universidad",
       "coste_certificado": "gratis",
       "estado": "disponible",
       "requisitos": null,
       "plazo_inscripcion": null,
-      "verificado_el": "2026-12-03",
+      "verificado_el": "2026-12-10",
       "notas": null
     },
     {
@@ -1208,7 +1214,7 @@
       "requisitos": "Mayor de 18 y residente en uno de los 12 países. Evaluación de competencias previa; plazas asignadas por mérito",
       "plazo_inscripcion": "2026-12-09",
       "verificado_el": "2026-12-03",
-      "notas": "Cierra el 9 de diciembre de 2026 a las 23:59 (hora de Madrid). Certificado de Coursera por cada curso completado."
+      "notas": "Convocatoria cerrada: el plazo terminó el 9 de diciembre de 2026 a las 23:59 (hora de Madrid). Certificado de Coursera por cada curso completado."
     },
     {
       "id": "sae-granada",
@@ -2142,7 +2148,7 @@
       "titulo": "AI Fluency for Creative Work",
       "resumen": "Cómo decidir si usar la IA en el trabajo creativo, dónde y de qué manera, con el marco de las 4D (delegar, describir, discernir y diligencia) y dos enfoques: valor creativo y producción.",
       "plataforma": "anthropic",
-      "url": "https://anthropic.skilljar.com/ai-fluency-for-creative-work",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-creative-work",
       "url_exacta": true,
       "temas": [
         "ia",
@@ -2151,14 +2157,14 @@
       "idiomas": [
         "en"
       ],
-      "horas": null,
+      "horas": 5,
       "nivel": "inicial",
       "tipo_certificado": "empresa_universidad",
       "coste_certificado": "gratis",
       "estado": "disponible",
       "requisitos": "Se recomienda hacer antes AI Fluency: Framework & Foundations",
       "plazo_inscripcion": null,
-      "verificado_el": "2026-12-06",
+      "verificado_el": "2026-12-10",
       "notas": "El temario termina con un cuestionario y el apartado «Conclusion and certificate»."
     },
     {
@@ -2255,6 +2261,147 @@
       "plazo_inscripcion": null,
       "verificado_el": "2026-12-06",
       "notas": "Seis lecciones (1 hora). Certificado gratuito válido un año. Descargarlo antes del 15 de diciembre de 2026 por el cambio de plataforma."
+    },
+    {
+      "id": "anthropic-k12-educators",
+      "titulo": "AI Fluency for pK–12 educators",
+      "resumen": "Fluidez en IA para docentes de infantil, primaria y secundaria con el marco de las 4D: cómo usar la IA en la preparación de clases y en el aula con criterio.",
+      "plataforma": "anthropic",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-k-12-educators",
+      "url_exacta": true,
+      "temas": [
+        "ia",
+        "docencia"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 3,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": "Se recomienda hacer antes AI Fluency: Framework & Foundations y AI Capabilities and Limitations; acceso a una herramienta de IA",
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-10",
+      "notas": "Insignia de finalización tras el cuestionario final."
+    },
+    {
+      "id": "anthropic-builders",
+      "titulo": "AI Fluency for builders",
+      "resumen": "Fluidez en IA para quienes crean productos, herramientas o automatizaciones con IA: aplicar el marco de las 4D al construir con estos sistemas.",
+      "plataforma": "anthropic",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-builders",
+      "url_exacta": true,
+      "temas": [
+        "ia"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 3,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": "Se recomienda hacer antes AI Fluency: Framework & Foundations; acceso a una herramienta de IA",
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-10",
+      "notas": "Insignia de finalización tras el cuestionario final."
+    },
+    {
+      "id": "anthropic-human-agent-teams",
+      "titulo": "Building effective human-agent teams (beta)",
+      "resumen": "Curso corto para responsables de equipo: cómo pasar del uso individual de la IA a equipos de personas que trabajan con agentes de IA.",
+      "plataforma": "anthropic",
+      "url": "https://academy.claude.com/courses/building-effective-human-agent-teams",
+      "url_exacta": true,
+      "temas": [
+        "ia",
+        "empresa"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 0.75,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": "Sin requisitos técnicos",
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-10",
+      "notas": "Versión beta. Insignia de finalización tras el cuestionario final."
+    },
+    {
+      "id": "anthropic-platform-101",
+      "titulo": "Claude Platform 101",
+      "resumen": "Primeros pasos para programar con la plataforma de Claude: desde la primera llamada a la API hasta construir una aplicación, con ejemplos en Python.",
+      "plataforma": "anthropic",
+      "url": "https://academy.claude.com/courses/claude-platform-101",
+      "url_exacta": true,
+      "temas": [
+        "ia",
+        "programacion"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "horas": 1.5,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": "Saber programar (Python en casi todas las demos), nociones de línea de comandos, cuenta en Claude Console y clave de API",
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-10",
+      "notas": "Las prácticas usan la API, que necesita crédito en la Claude Console. Insignia de finalización tras el cuestionario final."
+    },
+    {
+      "id": "santander-copilot-ia-fundamentos",
+      "titulo": "Copilot: Fundamentos de la Inteligencia Artificial",
+      "resumen": "Curso introductorio de Santander Open Academy sobre los fundamentos de la inteligencia artificial y el uso de Microsoft Copilot.",
+      "plataforma": "santander",
+      "url": "https://app.santanderopenacademy.com/es/course/copilot-ai-fundamentals",
+      "url_exacta": true,
+      "temas": [
+        "ia",
+        "productividad"
+      ],
+      "idiomas": null,
+      "horas": null,
+      "nivel": null,
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "convocatoria",
+      "requisitos": "Mayor de 18; no hace falta ser cliente",
+      "plazo_inscripcion": "2026-12-31",
+      "verificado_el": "2026-12-10",
+      "notas": "Gratuito según la página de Banco Santander; inscripción hasta el 31 de diciembre. La ficha del curso no se pudo leer, así que horas, idioma y nivel están sin confirmar."
+    },
+    {
+      "id": "elementsofai-intro",
+      "titulo": "Elements of AI: Introducción a la IA",
+      "resumen": "Curso introductorio de la Universidad de Helsinki y MinnaLearn para entender qué es la inteligencia artificial, qué puede hacer y cómo afecta a la vida diaria, sin necesidad de programar ni de matemáticas avanzadas.",
+      "plataforma": "elementsofai",
+      "url": "https://course.elementsofai.com/es",
+      "url_exacta": true,
+      "temas": [
+        "ia"
+      ],
+      "idiomas": [
+        "es",
+        "en"
+      ],
+      "horas": null,
+      "nivel": "inicial",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "gratis",
+      "estado": "disponible",
+      "requisitos": null,
+      "plazo_inscripcion": null,
+      "verificado_el": "2026-12-10",
+      "notas": "Certificado digital gratuito, en el idioma en que se hace el curso. La segunda parte (Building AI) tiene el curso gratis pero el certificado cuesta 50 €: no se incluye."
     }
   ]
 }
