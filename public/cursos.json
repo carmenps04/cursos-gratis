@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-10",
+  "actualizado": "2026-12-13",
   "leyenda": {
     "tipo_certificado": {
       "oficial_es": "Certificado oficial del sistema español (certificado de profesionalidad o de competencia: SEPE, SAE)",
@@ -220,16 +220,23 @@
       "condiciones": "Curso «Introducción a la IA» gratuito, también en español, con certificado digital gratuito. El certificado de la segunda parte, Building AI (en inglés), cuesta 50 € y no se incluye.",
       "incluir": true,
       "verificado_el": "2026-12-10"
+    },
+    {
+      "id": "uned-abierta",
+      "nombre": "UNED Abierta",
+      "url": "https://iedra.uned.es/",
+      "tipo_certificado": "empresa_universidad",
+      "coste_certificado": "pago",
+      "condiciones": "MOOC gratuitos de la UNED (plataforma iedra); hay que registrarse. Al superar la autoevaluación se obtienen insignias digitales gratuitas, que son una acreditación informal sin créditos ECTS. El certificado digital, con reconocimiento en créditos ECTS, es de pago: el precio varía según el curso y lo fija el Consejo Social de la UNED. Se paga con tarjeta y no se devuelve. No es un título oficial.",
+      "incluir": false,
+      "motivo_exclusion": "Certificado de pago (solo la insignia digital, informal, es gratuita)",
+      "verificado_el": "2026-12-13"
     }
   ],
   "pendientes_de_verificar": [
     {
       "nombre": "MiríadaX",
       "duda": "Una fuente antigua indica que el certificado de superación cuesta unos 40 euros; comprobar si sigue así."
-    },
-    {
-      "nombre": "UNED Abierta",
-      "duda": "Emite credenciales; falta comprobar coste y condiciones actuales."
     },
     {
       "nombre": "Domestika",
